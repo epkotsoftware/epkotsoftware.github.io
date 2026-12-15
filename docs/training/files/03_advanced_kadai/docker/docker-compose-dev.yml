@@ -18,7 +18,7 @@ services:
     platform: linux/x86_64 # M1チップ対応
     container_name: "${NAME_PREFIX}-mysql"
     hostname: ${DB_HOST_NAME}
-    image: mysql:8.4.11
+    image: mysql:8.4.13.1
     ports:
       - "${IP}:${PORT_DB}:3306"
     volumes:
