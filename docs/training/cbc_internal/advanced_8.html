@@ -46,8 +46,8 @@
 
     <div class="exercise">
       <span class="label">課題</span><br>
-      作るのは <code>03_advanced/htdocs/sortable2/index.php</code> です。<strong>新しいフォルダを作って、そこに置きます。</strong><br>
-      いま動いている <code>index.php</code> は<strong>そのまま残してください。</strong>消さずに、隣に作ります。<br>
+      <code>03_advanced/htdocs/sortable2/index.php</code> を編集します。<strong>フォルダやファイルがない場合は作成してください。</strong><br>
+      これまで使っていた <code>03_advanced/htdocs/index.php</code> は<strong>そのまま残してください。</strong><br>
       章の途中に<strong>演習が2つ</strong>あります（この色の枠です）。
     </div>
 
@@ -494,9 +494,10 @@ function/update.php     → 更新
 
     <div class="exercise">
       <span class="label">演習1</span><br>
-      <code>sortable2/</code> フォルダを作り、<strong><code>config/config.php</code> を分けてください。</strong><br>
+      <code>sortable2/</code> の中に <code>config</code> フォルダを作り、<strong>DBの接続設定を <code>config/config.php</code> に移してください。</strong><br>
       <code>index.php</code> から <code>require_once</code> で読み込んで、<strong>一覧が表示されるところまで</strong>動かします。<br>
-      動いたら、<code>config.php</code> のファイル名を<strong>わざと変えてみてください。</strong>どんなエラーが出るか見ておきます。
+      動いたら、<code>config.php</code> のファイル名を<strong>わざと変えてみてください。</strong>どんなエラーが出るか見ておきます。<br>
+      エラーを確認したら、ファイル名を <code>config.php</code> に戻し、一覧が表示されることを確認してください。
       <span class="ad-label">index.php（穴埋め）</span>
       <code class="ad-code hl"><span class="sy-tag">&lt;?php</span>
 <span class="ad-k"><span class="blank">xxxxxx</span></span> <span class="ad-c">__DIR__</span> . <span class="ad-s">'/config/config.php'</span>;  <span class="ad-cm">/* 無いと止まる・1回だけ読む書き方は？（この章） */</span>
@@ -520,6 +521,7 @@ function/update.php     → 更新
 
     <p>
       全部分け終わると、<code>index.php</code> はこうなります。
+      #7 で部署の選択肢をDBから作った場合は、部署一覧を取得する処理も残してください。
     </p>
 
     <div class="vscode">
@@ -542,9 +544,7 @@ function/update.php     → 更新
 7
 8
 9
-10
-11
-12</div>
+10</div>
         <pre class="vscode-code"><span class="sy-tag">&lt;?php</span>
 <span class="ad-k">require_once</span> <span class="ad-c">__DIR__</span> . <span class="ad-s">'/config/config.php'</span>;
 
@@ -554,14 +554,12 @@ function/update.php     → 更新
      LEFT JOIN departments AS g ON s.department_id = g.id
      ORDER BY s.id'</span>
 )-&gt;<span class="ad-f">fetchAll</span>();
-
-<span class="ad-v">$departments</span> = <span class="ad-v">$pdo</span>-&gt;<span class="ad-f">query</span>(<span class="ad-s">'SELECT * FROM departments ORDER BY id'</span>)-&gt;<span class="ad-f">fetchAll</span>();
 <span class="sy-tag">?&gt;</span></pre>
       </div>
     </div>
 
     <div class="point">
-      <span class="label">PHPが12行になった</span><br>
+      <span class="label">PHPが10行になった</span><br>
       <strong>登録も更新も、ここには書かれていません。</strong>「つないで、一覧を取って、画面を出す」だけです。<br>
       登録の中身が気になったら <code>function/insert.php</code> を開けばいい。<strong>読む順番を、自分で選べるようになりました。</strong>
     </div>
@@ -575,14 +573,14 @@ function/update.php     → 更新
     <div class="ad-compare">
       <div class="ad-compare-item is-ng">
         <span class="ad-compare-label">これまで</span>
-        <code class="ad-code">&lt;form action=""&gt;
+        <code class="ad-code">&lt;form method="post" action=""&gt;
 
 $.ajax({ url: 'index.php' })</code>
         <p>どちらも自分自身に送っていた</p>
       </div>
       <div class="ad-compare-item is-ok">
         <span class="ad-compare-label">これから</span>
-        <code class="ad-code">&lt;form action="./function/insert.php"&gt;
+        <code class="ad-code">&lt;form method="post" action="./function/insert.php"&gt;
 
 $.ajax({ url: './function/update.php' })</code>
         <p>それぞれの担当ファイルへ送る</p>

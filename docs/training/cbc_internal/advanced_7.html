@@ -305,7 +305,9 @@
     <div class="note">
       <span class="label">data-id をHTMLに持たせる</span><br>
       どの札がどのレコードなのか、JavaScript から分かるようにしておきます。<br>
-      <code class="hl"><span class="sy-tag">&lt;div</span> <span class="sy-attr">class</span>=<span class="sy-str">"drag"</span> <span class="sy-attr">data-id</span>=<span class="sy-str">"&lt;?= (int)$row['id'] ?&gt;"</span><span class="sy-tag">&gt;</span></code><br>
+      <code class="ad-code hl"><span class="sy-tag">&lt;div</span> <span class="sy-attr">class</span>=<span class="sy-str">"drag"</span>
+     <span class="sy-attr">data-id</span>=<span class="sy-str">"&lt;?= (int)$row['id'] ?&gt;"</span>
+     <span class="sy-attr">style</span>=<span class="sy-str">"left: &lt;?= (int)$row['left_x'] ?&gt;px; top: &lt;?= (int)$row['top_y'] ?&gt;px;"</span><span class="sy-tag">&gt;</span></code>
       <strong><code>data-</code> で始まる属性</strong>は、自由に付けられます。HTMLの決まった属性ではなく、<strong>「自分で使うための入れ物」</strong>です。
     </div>
 
@@ -875,7 +877,8 @@ $ is not defined</span></code>
       <div>
         <span class="ad-label">HTML（PHPで出力）</span>
         <code class="ad-code hl"><span class="sy-tag">&lt;div</span> <span class="sy-attr">class</span>=<span class="sy-str">"drag department&lt;?= (int)$row['department_id'] ?&gt;"</span>
-     <span class="sy-attr">data-id</span>=<span class="sy-str">"&lt;?= (int)$row['id'] ?&gt;"</span><span class="sy-tag">&gt;</span></code>
+     <span class="sy-attr">data-id</span>=<span class="sy-str">"&lt;?= (int)$row['id'] ?&gt;"</span>
+     <span class="sy-attr">style</span>=<span class="sy-str">"left: &lt;?= (int)$row['left_x'] ?&gt;px; top: &lt;?= (int)$row['top_y'] ?&gt;px;"</span><span class="sy-tag">&gt;</span></code>
       </div>
       <div>
         <span class="ad-label">CSS（自分のCSSファイル）</span>
@@ -930,14 +933,14 @@ $ is not defined</span></code>
       <span class="label">作るテーブルの形</span><br>
       <code>departments</code> は<strong>2カラムだけ</strong>です。<code>id</code> と <code>department</code>。<br>
       <code>sortable</code> に足す <code>department_id</code> は、<strong><code>departments.id</code> と同じ型</strong>にします。型が違うと繋がらないことがあります。<br>
-      <strong>すでに入っている12件にも、忘れずに値を入れてください。</strong>空のままだと <code>LEFT JOIN</code> しても所属が付きません。
+      <strong>#6 で追加した人も含め、登録済みの全員に所属を設定してください。</strong>空のままだと <code>LEFT JOIN</code> しても所属が付きません。
     </div>
 
     <div class="exercise">
       <span class="label">演習5</span><br>
       <strong>所属の機能を足してください。</strong>やることは4つです。<br>
       <strong>1.</strong> <code>departments</code> テーブルを作り、開発部・営業部を入れる<br>
-      <strong>2.</strong> <code>sortable</code> に <code>department_id</code> カラムを足す（既存の12件にも値を入れておく）<br>
+      <strong>2.</strong> <code>sortable</code> に <code>department_id</code> カラムを足す（登録済みの全員に所属を設定する）<br>
       <strong>3.</strong> 一覧の SQL を <code>LEFT JOIN</code> に書き換え、クラス名を出し分ける<br>
       <strong>4.</strong> 登録フォームに選択欄を足し、<code>INSERT</code> に <code>department_id</code> を含める<br>
       <br>
