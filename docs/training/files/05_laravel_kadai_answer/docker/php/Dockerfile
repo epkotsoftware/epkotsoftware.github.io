@@ -1,8 +1,8 @@
-FROM php:8.5.9-apache
+FROM php:8.5.13-apache
 # composer php.iniをコピー
 COPY ./php.ini /usr/local/etc/php/
 # composer インストール (マルチステージビルド)
-COPY --from=composer:2.10.2 /usr/bin/composer /usr/bin/composer
+COPY --from=composer/composer:2.11.4 /usr/bin/composer /usr/bin/composer
 # apt(Advanced Package Tool) パッケージインストール
 # PDO driver インストール(mysql)
 # mod_rewrite 有効化
