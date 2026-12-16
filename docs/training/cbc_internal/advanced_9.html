@@ -47,7 +47,7 @@
 
     <div class="exercise">
       <span class="label">課題</span><br>
-      作るのは <code>03_advanced/htdocs/sortable3/index.php</code> です。<strong>また新しいフォルダを作ります。</strong><br>
+      <code>03_advanced/htdocs/sortable3/index.php</code> を編集します。<strong>フォルダやファイルがない場合は作成してください。</strong><br>
       <code>sortable2/</code> はそのまま残してください。<strong>3つとも並べて残します。</strong><br>
       章の途中に<strong>演習が3つ</strong>あります（この色の枠です）。
     </div>
@@ -312,7 +312,7 @@ $rows = $select->select($sql);</code>
 
     <div class="exercise">
       <span class="label">演習1</span><br>
-      <code>sortable3/</code> フォルダを作り、<strong><code>Controller/Connect.php</code> を作ってください。</strong><br>
+      <code>sortable3/</code> の中に <code>Controller</code> フォルダを作り、<strong>その中に <code>Connect.php</code> を作ってください。</strong><br>
       <code>Connect</code> と <code>SelectData</code> の2つを書きます。<code>index.php</code> から <code>new</code> して呼び出し、<strong>一覧が表示されるところまで</strong>動かします。
       <span class="ad-label">Controller/Connect.php（穴埋め）</span>
       <code class="ad-code hl"><span class="ad-k">class</span> <span class="ad-c">Connect</span>
@@ -550,7 +550,8 @@ $rows = $select->select($sql);</code>
       <span class="label">演習2</span><br>
       <code>Controller/AppController.php</code> を作り、<strong><code>Connect</code> を受け継がせてください。</strong><br>
       <code>insertSortable()</code> と <code>updateSortable()</code> の2つを書きます。<strong>どちらにも <code>$pdo</code> を渡さない</strong>のがポイントです。<br>
-      書けたら、<code>Connect</code> の <code>protected</code> を <code>private</code> に変えてみてください。<strong>どんなエラーが出るか見ておきます。</strong>
+      書けたら、<code>Connect</code> の <code>protected</code> を <code>private</code> に変えてみてください。<strong>どんなエラーが出るか見ておきます。</strong><br>
+      エラーを確認したら、<code>private</code> を <code>protected</code> に戻してください。
       <span class="ad-label">Controller/AppController.php（穴埋め）</span>
       <code class="ad-code hl"><span class="ad-k">class</span> <span class="ad-c">AppController</span> <span class="blank">xxxxxx</span> <span class="ad-c">Connect</span>  <span class="ad-cm">/* 受け継ぐときに書く語は？（この章） */</span>
 {
@@ -655,6 +656,7 @@ if (isset($_POST['id'])) {
     </div>
 
     <h3>index.php はこうなる</h3>
+    <p>部署の選択肢をDBから作っている場合は、部署一覧も <code>$select-&gt;select()</code> で取得してください。</p>
 
     <div class="vscode">
       <div class="vscode-titlebar">
@@ -678,9 +680,7 @@ if (isset($_POST['id'])) {
 9
 10
 11
-12
-13
-14</div>
+12</div>
         <pre class="vscode-code"><span class="sy-tag">&lt;?php</span>
 <span class="ad-k">require_once</span> <span class="ad-c">__DIR__</span> . <span class="ad-s">'/Controller/Connect.php'</span>;
 
@@ -692,8 +692,6 @@ if (isset($_POST['id'])) {
      LEFT JOIN departments AS g ON s.department_id = g.id
      ORDER BY s.id'</span>
 );
-
-<span class="ad-v">$departments</span> = <span class="ad-v">$select</span>-&gt;<span class="ad-f">select</span>(<span class="ad-s">'SELECT * FROM departments ORDER BY id'</span>);
 <span class="sy-tag">?&gt;</span></pre>
       </div>
     </div>
