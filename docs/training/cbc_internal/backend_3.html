@@ -656,10 +656,12 @@ public function boot(): void
 {
     DB::listen(fn ($q) =&gt; logger($q-&gt;sql));
 }</div>
-      <code>storage/logs/laravel.log</code> に出ます。<strong><code>with()</code> の有無で行数が変わる</strong>のを、一度見ておくと納得できます。<br>
+      コンテナ内で次のコマンドを実行すると、<code>storage/logs/laravel.log</code> に新しく書き込まれた行だけが表示されます。
+      <div class="bk-cmd"><span class="is-prompt">$</span> tail -n 0 -F storage/logs/laravel.log</div>
+      ブラウザでメンバー一覧を1回読み込み、ログを確認したら <code>Ctrl+C</code> で表示を止めます。<code>with()</code> の有無を切り替えて同じ手順を繰り返し、<strong>SQLの実行回数を比較してください。</strong><br>
       上の比較は、<strong>メンバー一覧とリレーションの取得だけ</strong>を数えています。この教材の Controller には、選択欄用の <code>Department::orderBy('id')->get()</code> もあり、<code>departments</code> を別に1回取得します。<br>
       そのため、掲載コードでメンバー12人を表示したときの <strong><code>departments</code> の SELECT は、<code>with()</code> なしで13回、ありで2回</strong>です。ログでは <code>departments</code> の SELECT を数えて比較してください。<br>
-      <strong>見終わったら消してください。</strong>全リクエストのSQLがログに残り続けます。
+      確認が終わったら、<strong>追加した <code>DB::listen(...)</code> の行を削除してください。</strong>残しておくと、ほかの画面で実行したSQLもログに記録されます。
     </div>
 
     <div class="exercise">
@@ -757,7 +759,7 @@ public function boot(): void
         </tr>
         <tr>
           <td>真っ白・500</td>
-          <td><code>storage/logs/laravel.log</code> の最後</td>
+          <td>コンテナ内で <code>tail -n 50 storage/logs/laravel.log</code> を実行</td>
         </tr>
         <tr>
           <td>404</td>
