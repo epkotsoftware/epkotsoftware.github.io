@@ -10,11 +10,23 @@ services:
       - "${IP}:${PORT_WEB}:80"
     volumes:
       - "../app:/var/www/app"
-      # vendor だけコンテナ側に置く。
-      # 8000 を超えるファイルを Windows のファイル共有ごしに読むと極端に遅くなるため。
-      # storage はここに置かない。中身が空になり Laravel が起動しなくなる
+      # vendor はファイル数が多く、Windows の共有フォルダでは読み込みに時間がかかる。
+      # ログとキャッシュは、PC 側の権限に左右されないよう Docker 側に保存する。
       - "vendor_volume:/var/www/app/vendor"
+      - "framework_volume:/var/www/app/storage/framework"
+      - "logs_volume:/var/www/app/storage/logs"
+      - "bootstrap_cache_volume:/var/www/app/bootstrap/cache"
     working_dir: /var/www/app
+    command:
+      - /bin/sh
+      - -ec
+      - |
+        mkdir -p storage/framework/cache/data storage/framework/sessions storage/framework/views storage/framework/testing
+        # PHP のコマンドを先に実行しても、Apache が同じログに追記できるようにする。
+        touch storage/logs/laravel.log
+        chown -R www-data:www-data storage/framework storage/logs bootstrap/cache
+        chmod 640 storage/logs/laravel.log
+        exec apache2-foreground
     restart: always
   db:
     platform: linux/x86_64 # M1チップ対応
@@ -45,3 +57,9 @@ volumes:
     name: "${NAME_PREFIX}-mysql-volume"
   vendor_volume:
     name: "${NAME_PREFIX}-vendor-volume"
+  framework_volume:
+    name: "${NAME_PREFIX}-framework-volume"
+  logs_volume:
+    name: "${NAME_PREFIX}-logs-volume"
+  bootstrap_cache_volume:
+    name: "${NAME_PREFIX}-bootstrap_cache-volume"

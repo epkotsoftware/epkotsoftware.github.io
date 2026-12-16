@@ -159,6 +159,7 @@ SQLはメソッドで書ける
     <p>
       環境は用意してあります。<strong>3つのコマンドで動きます。</strong>
     </p>
+    <p>すでに演習を始めている方は、今の環境をそのまま使えます。<code>docker-compose-dev.yml</code> を入れ替える必要はありません。</p>
 
     <h3>コンテナを起動する</h3>
 
@@ -270,10 +271,11 @@ SQLはメソッドで書ける
 
     <div class="note">
       <span class="label">動かないときに見る場所</span><br>
-      <strong>画面が真っ白</strong>… <code>storage/logs/laravel.log</code> にエラーが出ています。<br>
+      <strong>画面が真っ白</strong>… パソコンのターミナルから、コンテナ内のログの最後の50行を確認します。
+      <div class="bk-cmd"><span class="is-prompt">$</span> docker exec training-laravel-web tail -n 50 storage/logs/laravel.log</div>
       <strong>500 が出る</strong>… 画面にエラーの内容が出ます。<code>.env</code> の <code>APP_DEBUG=true</code> のときだけです。<br>
-      <strong>Permission denied と出る</strong>… Laravel が <code>storage/</code> に書き込めていません。次のコマンドで、だれでも書き込める設定に変えると直ります。
-      <div class="bk-cmd"><span class="is-prompt">$</span> docker exec training-laravel-web chmod -R 777 storage</div>
+      <strong>Permission denied と出る</strong>… エラーに表示されたファイルのパスを確認してください。<br>
+      新しい環境では、起動時にログとキャッシュの書き込み権限を設定します。エラーが続く場合は、権限を変更せず、ファイルのパスを講師に伝えてください。<br>
       <strong>そもそも繋がらない</strong>… <code>docker ps</code> でコンテナが動いているか確認してください。
     </div>
   </section>
@@ -296,7 +298,7 @@ SQLはメソッドで書ける
 ├── <span class="is-new">routes/web.php</span>           ← URLと処理の対応
 ├── public/                 ← 公開フォルダ（CSS・JS・画像）
 ├── config/                 ← 設定
-├── storage/                ← ログ・キャッシュ
+├── storage/                ← ログ・キャッシュはコンテナ内で確認
 ├── vendor/                 ← composer で入れた部品
 └── .env                    ← 接続情報など</div>
 
