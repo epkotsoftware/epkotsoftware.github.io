@@ -693,7 +693,13 @@ if ($sortable === null) {
 15
 16
 17
-18</div>
+18
+19
+20
+21
+22
+23
+24</div>
         <pre class="vscode-code"><span class="ad-v">$</span>(<span class="ad-s">'.drag'</span>).<span class="ad-f">draggable</span>({
     <span class="ad-f">containment</span>: <span class="ad-s">'#drag-area'</span>,
     <span class="ad-f">cursor</span>: <span class="ad-s">'move'</span>,
@@ -709,6 +715,12 @@ if ($sortable === null) {
             <span class="ad-f">type</span>: <span class="ad-s">'PATCH'</span>,
             <span class="ad-f">url</span> : <span class="ad-s">'/sortable/'</span> + <span class="ad-v">id</span>,
             <span class="ad-f">data</span>: { <span class="ad-f">left</span>: <span class="ad-v">left</span>, <span class="ad-f">top</span>: <span class="ad-v">top</span> }
+        })
+        .<span class="ad-f">done</span>(<span class="ad-k">function</span> () {
+            <span class="ad-v">console</span>.<span class="ad-f">log</span>(<span class="ad-s">'保存しました'</span>);
+        })
+        .<span class="ad-f">fail</span>(<span class="ad-k">function</span> (<span class="ad-v">xhr</span>) {
+            <span class="ad-v">console</span>.<span class="ad-f">log</span>(<span class="ad-s">'失敗:'</span>, <span class="ad-v">xhr</span>.<span class="ad-v">status</span>);
         });
     }
 });</pre>
@@ -730,12 +742,10 @@ if ($sortable === null) {
     </div>
 
     <div class="caution">
-      <span class="label">失敗したときのことも書く</span><br>
-      通信は<strong>失敗します。</strong>サーバーが落ちていることも、通信が切れることもあります。
-      <div class="ad-code">.fail(function (xhr) {
-    console.log('失敗:', xhr.status);
-});</div>
-      <strong>何も書かないと、失敗しても画面上は成功に見えます。</strong>札は動いたのに保存されていない、という状態です。
+      <span class="label">保存できたかを確認する</span><br>
+      札は画面上で動いても、通信に失敗すると新しい位置は保存されません。<br>
+      ブラウザの開発者ツールでコンソールを開いてから、札を動かしてください。<br>
+      保存に成功すると <code>.done()</code> が「保存しました」と表示し、失敗すると <code>.fail()</code> が「失敗:」と <code>xhr.status</code> の値を表示します。
     </div>
 
     <div class="exercise">

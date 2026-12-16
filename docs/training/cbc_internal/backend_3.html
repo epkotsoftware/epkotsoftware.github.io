@@ -424,6 +424,7 @@ Blade 側で $sortables として使える</div>
 
     <p>
       前のページで <code>web.php</code> に <code>view('sortable')</code> と直接書きました。<strong>Controller を通すように変えます。</strong>
+      <code>routes/web.php</code> の先頭にある <code>use</code> の下に、<code>SortableController</code> の <code>use</code> を追加してください。ルートは <code>/</code> の <code>GET</code> だけを書き換えます。
     </p>
 
     <div class="ad-compare">
@@ -436,7 +437,9 @@ Blade 側で $sortables として使える</div>
       </div>
       <div class="ad-compare-item is-ok">
         <span class="ad-compare-label">これから</span>
-        <div class="ad-code">Route::get('/', [SortableController::class, 'index'])
+        <div class="ad-code">use App\Http\Controllers\SortableController;
+
+Route::get('/', [SortableController::class, 'index'])
     -&gt;name('sortable.index');</div>
         <p><strong>Controller の <code>index</code> が動きます。</strong></p>
       </div>
