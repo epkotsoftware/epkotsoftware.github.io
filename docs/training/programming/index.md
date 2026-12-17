@@ -1646,8 +1646,8 @@ Modelを作る際に`SoftDeletes`を使うことは多いかと思います。
 
 ここまでの学習の復習等にご活用ください。
 
-- PHPプログラミング入門講座🔰【初心者でも1時間で学べるPHP入門！フル字幕】
-  - <https://youtu.be/J_pASVQXElA>
+- `20:20` 3_PHP入門
+  - <https://www.youtube.com/watch?v=Z0fO5CEx8T4>
 - 初心者向けPHPプログラミングチュートリアル(1:04:30 ～)
   - <https://youtu.be/HNHjpmdPFNU?t=3870s>
 - 初心者向けJavaScript入門講座

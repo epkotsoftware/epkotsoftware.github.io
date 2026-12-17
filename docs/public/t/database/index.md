@@ -2,14 +2,19 @@
 
 ## データベース入門
 
-- 動画
-  - <https://www.youtube.com/playlist?list=PLgx8xyH2m7OXK1GZK1DFVmyifWtoYb2kq> (2024.6.12リンク修正)
-    - `6:16` データベースとは？【分かりやすい解説シリーズ #5】【プログラミング】 <https://youtu.be/mYOAY-xF5wk?si=3pbWGXly-wEmLumB>
-    - `7:07` SELECT文とは？【分かりやすい解説シリーズ #39】【プログラミング】 <https://youtu.be/0tfRqG_FlhI?si=Q5UdlcVeDPTKM_F3>
-    - `4:40` INSERT文とは？【分かりやすい解説シリーズ #41】【プログラミング】 <https://youtu.be/BLOVHYq4i88?si=0BFE-qAGFg4fYZfL>
-    - `4:15` UPDATE文とは？【分かりやすい解説シリーズ #43】【プログラミング】 <https://youtu.be/_ng47wPVwW4?si=1YVo4DQx2fELkSiv>
-    - `5:20` DELETE文／TRUNCATE文とは？【分かりやすい解説シリーズ #44】【プログラミング】 <https://youtu.be/KOsmN_Ab2pY?si=IxY-yCAfnhTbYP7A>
-    - `4:17` トランザクション管理とは？【分かりやすい解説シリーズ #25】【プログラミング】 <https://youtu.be/KKOxIuwCjcQ?si=tYVwseDyZf4_MXj->
+- 動画（データベース入門）
+  - `2:29` 13_データベースとは
+    - <https://www.youtube.com/watch?v=aJbJnjp7BAU>
+  - `3:05` 06_SELECT文とは
+    - <https://www.youtube.com/watch?v=nQi7dqaN3k0>
+  - `1:36` 05_INSERT文とは
+    - <https://www.youtube.com/watch?v=jwk5zBHorAE>
+  - `1:34` 04_UPDATE文とは
+    - <https://www.youtube.com/watch?v=pros1w9ralc>
+  - `2:16` 03_DELETE文とTRUNCATE文とは
+    - <https://www.youtube.com/watch?v=8QO3LhaIZmc>
+  - `2:11` 08_トランザクション管理とは
+    - <https://www.youtube.com/watch?v=wZij2RrSqc4>
 - 記事
   - データベースの基礎知識【実例を交えて説明】 <https://blog.senseshare.jp/whats-database.html>
   - データベース操作の基礎を学ぼう！SELECT編 <https://blog.senseshare.jp/select.html>
@@ -17,6 +22,22 @@
   - データベース操作の基礎を学ぼう！UPDATE編 <https://blog.senseshare.jp/update.html>
   - データベース操作の基礎を学ぼう！DELETE編 <https://blog.senseshare.jp/delete.html>
   - トランザクション管理とは？ <https://blog.senseshare.jp/database-transaction.html>
+- 動画（参考：設計・セキュリティ）
+  - `3:18` 01_データベース設計のやり方
+    - <https://www.youtube.com/watch?v=9hrFjp4wqc0>
+  - `3:23` 07_正規化とは
+    - <https://www.youtube.com/watch?v=11ZwCaJWWyw>
+  - `3:35` 02_SQLインジェクション
+    - <https://www.youtube.com/watch?v=crigrYVV3D0>
+- 動画（参考：PHPからデータベースを操作する）
+  - `3:02` 12_PHPからデータベースを操作する手順
+    - <https://www.youtube.com/watch?v=Nqy6j0VOw0E>
+  - `3:02` 11_プレースホルダとは
+    - <https://www.youtube.com/watch?v=5CtvaTOufaQ>
+  - `1:56` 10_queryとprepareの使い分け
+    - <https://www.youtube.com/watch?v=A8UARgSvv0s>
+  - `1:59` 09_フェッチモードとは
+    - <https://www.youtube.com/watch?v=pVWEbdMRdBw>
 
 ### 論理削除
 
@@ -64,17 +85,20 @@ CREATE TABLE `<テーブル名>` (
 - 基本情報技術者試験で覚えておきたいSQL文の基本構文について
   - <https://www.foresight.jp/fe/column/sql/>
 - 動画
-  - SQL入門講座
-    - <https://www.youtube.com/playlist?list=PLs3eD4QT7ow6mguoDEUsS-dRbzf_nkeei>
-      - `1:02:14`【SQL入門講座 合併版】SQLの基本をたった1時間で学べます【初心者向けデータベース入門】
-      - `15:34` 小学生でもわかるSQLの基本【SQL講座①】
-      - `8:22` 小学生でもわかるSQLのGROUP BYと集計関数【SQL講座②】
-      - `11:49` 小学生でもわかるSQLのテーブル結合【SQL講座③】
-      - `8:21` 小学生でもわかるSQLのCASE式【SQL講座④】
-      - `11:56` 小学生でもわかるサブクエリ【SQL講座⑤】
-      - `6:46` 知らないと恥をかくIT用語「SQL」を解説！DBとの違いを説明できますか？
-  - 【MySQL入門決定版】2時間半で学ぶ初心者向けMySQLデータベースチュートリアル【MySQLの基本とSQLの基礎文法の徹底的にマスター】
-    - <https://youtu.be/kKMm1acGt3I>
+  - `4:15` 14_SQL講座① SELECTの基本
+    - <https://www.youtube.com/watch?v=N9HRpvD-V_Q>
+  - `3:35` 15_SQL講座② GROUP BYと集計関数
+    - <https://www.youtube.com/watch?v=x2evlevvg5M>
+  - `3:52` 16_SQL講座③ テーブルの結合
+    - <https://www.youtube.com/watch?v=5Q0jziBQvvM>
+  - `3:15` 17_SQL講座④ CASE式
+    - <https://www.youtube.com/watch?v=Qk3Z5xTMh9w>
+  - `3:32` 18_SQL講座⑤ サブクエリ
+    - <https://www.youtube.com/watch?v=M_mWJxmlXXo>
+  - `2:49` 19_IT用語「SQL」
+    - <https://www.youtube.com/watch?v=rSzm-eGjvnc>
+  - `19:26` 20_MySQL入門 データベースとSQLの基本
+    - <https://www.youtube.com/watch?v=_kHlJEPqMyE>
 
 ## SQLコマンド実行順
 
@@ -104,16 +128,16 @@ SELECTを使う際に実行される順番は、記述順ではなく
 [SQL練習問題](#sql練習問題)で、サブクエリ関連でつまずいたら  
 以下の資料で復習しましょう。
 
-- `【SQL超入門講座】22.サブクエリ｜SQLの中にSQLを書いて二段階抽出する方法`
-  - <https://youtu.be/Oys2AjAzxYE>
+- `2:27` 21_SQL超入門 サブクエリで二段階の集計
+  - <https://www.youtube.com/watch?v=6U0Q2IvVMAQ>
 - `【SQL】スカラ・サブクエリを１分でわかりやすく解説`
   - <https://it-biz.online/it-skills/scalar-subquery/>
 - `SQLでIN句を使おう!基本からサブクエリ活用方法まで一覧紹介`
   - <https://www.sejuku.net/blog/72497>
-- `【基本情報技術者】よく分かるSQL⑪ ~副問合せ~`
-  - <https://youtu.be/dPYl1CH9X3g>
-- `小学生でもわかるサブクエリ【SQL講座⑤】`（動画：SQL入門でも学習済み）
-  - <https://youtu.be/6WgcDWcWAUE>
+- `2:58` 22_基本情報技術者のSQL 副問合せ
+  - <https://www.youtube.com/watch?v=CDAOP0MZXPI>
+- `3:32` 18_SQL講座⑤ サブクエリ（動画：SQL入門でも学習済み）
+  - <https://www.youtube.com/watch?v=M_mWJxmlXXo>
 - 【公式】`MySQL :: MySQL 8.0 リファレンスマニュアル :: 13.2.11 サブクエリー` （難しければ飛ばしてください）
   - <https://dev.mysql.com/doc/refman/8.0/ja/subqueries.html>
 

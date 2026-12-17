@@ -10,15 +10,42 @@
 
 動画については、「開発手法編」で閲覧したものと同一のものなので飛ばしても問題ありません。
 
-- システム設計の流れ｜基本設計と詳細設計の違いや、設計書の書き方を解説！
-  - <https://youtu.be/OXJtc_aBm9M>
+- `7:21` 01_システム設計の流れ
+  - <https://www.youtube.com/watch?v=sTwj84GemFg>
 - システム設計とは？基本情報技術者試験の重要用語解説！
   - <https://www.foresight.jp/fe/column/system-design/>
 
 ## データベース設計
 
 - データベース入門講座
-  - <https://www.youtube.com/playlist?list=PL-1KBX2gDRujQaRgEByueezHBiqHP8KDD>
+  - `3:23` 02_データベースとSQLの入門
+    - <https://www.youtube.com/watch?v=h8RKe7qaegg>
+  - `4:58` 03_リレーションとER図
+    - <https://www.youtube.com/watch?v=KF4CozzZogA>
+  - `3:13` 04_正規化
+    - <https://www.youtube.com/watch?v=T4VvKpOn8vU>
+  - `6:13` 05_テーブル設計の手順
+    - <https://www.youtube.com/watch?v=xOd7CXBFemo>
+  - `4:50` 06_トランザクション
+    - <https://www.youtube.com/watch?v=JE7iX1SldV8>
+  - `6:08` 07_ロック（排他制御）
+    - <https://www.youtube.com/watch?v=nga-Pg_w0s0>
+  - `5:22` 08_デッドロック
+    - <https://www.youtube.com/watch?v=ubhMsBrBoKA>
+  - `3:53` 09_インデックス
+    - <https://www.youtube.com/watch?v=f3aHhElo2qg>
+  - `3:22` 10_パーティション
+    - <https://www.youtube.com/watch?v=CEpBjxg03qw>
+  - `3:46` 11_N+1問題
+    - <https://www.youtube.com/watch?v=fYAxEkDVVJ8>
+  - `2:57` 12_バルクインサート
+    - <https://www.youtube.com/watch?v=UqMTWvlDqL4>
+  - `2:58` 13_実行計画
+    - <https://www.youtube.com/watch?v=SZ3G3e0cVvk>
+  - `2:58` 14_性能の改善
+    - <https://www.youtube.com/watch?v=ZF0OXUcH3BA>
+  - `4:33` 15_データ移行
+    - <https://www.youtube.com/watch?v=imIaxHdO9kU>
 - 基本情報技術者試験の鬼門であるデータベースの正規化について解説
   - <https://www.foresight.jp/fe/column/normalization/>
 
@@ -44,8 +71,8 @@ Mermaidを使って、適当なテーブルを追加したり、カラムを追�
 
 ## UML
 
-- UMLとは？クラス図・シーケンス図など種類や書き方、ツールを解説！【統一モデリング言語】UML入門
-  - <https://youtu.be/EvO_BvCJUCA>
+- `2:17` 16_UML
+  - <https://www.youtube.com/watch?v=th06QK2_ebo>
 - diagrams.net（Draw.io）
   - こちらで無料で図の作成が可能です。
   - <https://app.diagrams.net/>

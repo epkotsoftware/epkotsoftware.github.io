@@ -27,13 +27,12 @@
 インデックスや実行計画を見るための「`EXPLAIN`」などの解説です。
 
 - `データベース入門講座`
-  - <https://www.youtube.com/playlist?list=PL-1KBX2gDRujQaRgEByueezHBiqHP8KDD>
-  - `データベースのインデクスとは？DBチューニングに必須のインデクスを徹底解説！`
-    - <https://youtu.be/iIoq-3veMYk>
-  - `【保存版】DBパフォーマンス・チューニング講座｜遅いデータベースを速くする方法とは`
-    - <https://youtu.be/UWSWKUMd71Q>
-  - `SQLの実行計画とは？DBのオプティマイザ とEXPLAINを解説！`
-    - <https://youtu.be/_xjoj1-DfkE>
+  - `3:53` 09_インデックス
+    - <https://www.youtube.com/watch?v=f3aHhElo2qg>
+  - `2:58` 14_性能の改善
+    - <https://www.youtube.com/watch?v=ZF0OXUcH3BA>
+  - `2:58` 13_実行計画
+    - <https://www.youtube.com/watch?v=SZ3G3e0cVvk>
 - `MySQL :: MySQL 8.0 リファレンスマニュアル :: 8 最適化`
   - <https://dev.mysql.com/doc/refman/8.0/ja/optimization.html>
 

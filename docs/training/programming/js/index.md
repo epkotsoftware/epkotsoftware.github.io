@@ -41,7 +41,24 @@ IE非対応だった機能が使えるようになります。
 まずは動画で学習することをおすすめします。
 
 - JavaScript講座
-  - <https://www.youtube.com/playlist?list=PLwM1-TnN_NN7-zdRV8YsGUB82VVhfYiWW>
+  - `3:42` 12_JavaScriptが必要な理由
+    - <https://www.youtube.com/watch?v=qMkEQC3sM94>
+  - `3:12` 13_JavaScriptの働き
+    - <https://www.youtube.com/watch?v=1tr_94HGeNs>
+  - `2:30` 14_オブジェクトとプロパティとメソッド
+    - <https://www.youtube.com/watch?v=pS534KHSYFU>
+  - `2:24` 15_オブジェクトをコードで書く
+    - <https://www.youtube.com/watch?v=rRUHSBRXDdo>
+  - `2:52` 16_変数とvar・let・const
+    - <https://www.youtube.com/watch?v=mbPFOALFLVQ>
+  - `2:27` 17_関数
+    - <https://www.youtube.com/watch?v=79MytFxEkd0>
+  - `2:59` 18_匿名関数・高階関数・コールバック関数
+    - <https://www.youtube.com/watch?v=q_u7zk9Kl_c>
+  - `3:46` 19_WebAPIとasync・await
+    - <https://www.youtube.com/watch?v=uVWl3xYwoXU>
+  - `4:03` 20_ユーザーのリストを作る
+    - <https://www.youtube.com/watch?v=jTWr2vCFdQQ>
 - 【JavaScript超入門講座】わずか50分で知識ゼロから基礎をマスター！
   - <https://youtu.be/QCjFPSO96RU>
 
@@ -342,8 +359,8 @@ API(Web API)を実行する際は非同期処理を使用します。
 レスポンスによく使われるJSONについても学習しましょう。
 
 - 動画
-  - 【JavaScript入門 #8】WebAPIを叩いてみよう！async await構文を使うと簡単！【ヤフー出身エンジニアの入門プログラミング講座】
-    - <https://youtu.be/QugDLcOo_EE>
+  - `3:46` 19_WebAPIとasync・await
+    - <https://www.youtube.com/watch?v=uVWl3xYwoXU>
   - JSONについてわかりやすく説明します
     - <https://youtu.be/us6xwYvThh4>
   - JavaScriptの非同期処理解説シリーズ
