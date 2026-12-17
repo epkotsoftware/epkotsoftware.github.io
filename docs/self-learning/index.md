@@ -59,7 +59,34 @@
   - eラーニングシステム
     - <https://github.com/epkotsoftware/training-docs/blob/main/e-learning/README.md>
 - `データベース入門講座`
-  - <https://www.youtube.com/playlist?list=PL-1KBX2gDRujQaRgEByueezHBiqHP8KDD>
+  - `3:23` 02_データベースとSQLの入門
+    - <https://www.youtube.com/watch?v=h8RKe7qaegg>
+  - `4:58` 03_リレーションとER図
+    - <https://www.youtube.com/watch?v=KF4CozzZogA>
+  - `3:13` 04_正規化
+    - <https://www.youtube.com/watch?v=T4VvKpOn8vU>
+  - `6:13` 05_テーブル設計の手順
+    - <https://www.youtube.com/watch?v=xOd7CXBFemo>
+  - `4:50` 06_トランザクション
+    - <https://www.youtube.com/watch?v=JE7iX1SldV8>
+  - `6:08` 07_ロック（排他制御）
+    - <https://www.youtube.com/watch?v=nga-Pg_w0s0>
+  - `5:22` 08_デッドロック
+    - <https://www.youtube.com/watch?v=ubhMsBrBoKA>
+  - `3:53` 09_インデックス
+    - <https://www.youtube.com/watch?v=f3aHhElo2qg>
+  - `3:22` 10_パーティション
+    - <https://www.youtube.com/watch?v=CEpBjxg03qw>
+  - `3:46` 11_N+1問題
+    - <https://www.youtube.com/watch?v=fYAxEkDVVJ8>
+  - `2:57` 12_バルクインサート
+    - <https://www.youtube.com/watch?v=UqMTWvlDqL4>
+  - `2:58` 13_実行計画
+    - <https://www.youtube.com/watch?v=SZ3G3e0cVvk>
+  - `2:58` 14_性能の改善
+    - <https://www.youtube.com/watch?v=ZF0OXUcH3BA>
+  - `4:33` 15_データ移行
+    - <https://www.youtube.com/watch?v=imIaxHdO9kU>
 - `こんな設計してない？ダメな理由を知って良い設計にしていこう！DB設計・SQLアンチパターン`
   - <https://youtu.be/CephPUUS09k>
   - 補足
@@ -273,8 +300,8 @@ Laravelを使わない場合でも、Composerでインストールが可能で�
 
 ## アジャイル開発
 
-- アジャイル開発入門！スクラムで実践するアジャイル開発のやり方と勉強法とは
-  - <https://youtu.be/Jm3I6QXzjXw>
+- `6:58` 01_アジャイル開発とスクラム
+  - <https://www.youtube.com/watch?v=HJrxakK2qvk>
 - Scrum Guides
   - <https://scrumguides.org/>
   - スクラムガイド（日本語）
@@ -295,13 +322,18 @@ Laravelを使わない場合でも、Composerでインストールが可能で�
 フレームワークを使用していることが多いので、参考程度に見ておきましょう。
 
 - 動画
-  - <https://youtube.com/playlist?list=PLCX3wwS3Gg4xfAHP_c5aGDzfO7r22u-ed>
-    - `6:21` バリデーションとは何なのか、現役エンジニアが解説【超入門編】
-    - `3:34` 【初心者向け】ハッシュ化と暗号化の違いとは？不可逆変換とは？
-    - `7:27` CSRFとは？ サイバー攻撃＆対策【分かりやすい解説シリーズ #58】【プログラミング】
-    - `8:03` SQLインジェクション【サイバー攻撃＆対策】【分かりやすい解説シリーズ #60】【プログラミング】
-    - `8:09` SSHとは？【分かりやすい解説シリーズ #65】【プログラミング】
-    - `4:56` 公開鍵認証とは？【分かりやすい解説シリーズ #24】【プログラミング】
+  - `1:59` 01_バリデーション
+    - <https://www.youtube.com/watch?v=COB3s1QYxTY>
+  - `1:22` 02_ハッシュ化と暗号化
+    - <https://www.youtube.com/watch?v=Ke4JxvRsUy4>
+  - `2:17` 03_CSRF
+    - <https://www.youtube.com/watch?v=ibFNAPHJNvg>
+  - `3:35` 02_SQLインジェクション
+    - <https://www.youtube.com/watch?v=crigrYVV3D0>
+  - `2:00` 04_SSH
+    - <https://www.youtube.com/watch?v=ilcAu6ZFjPg>
+  - `1:56` 05_公開鍵認証
+    - <https://www.youtube.com/watch?v=mLGyq6qzlPA>
 - 基本情報技術者試験で問われる情報セキュリティの基本を解説！
   - <https://www.foresight.jp/fe/column/information-security/>
 - PHP

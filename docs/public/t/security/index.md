@@ -11,13 +11,18 @@
 ## 動画学習
 
 - 動画
-  - <https://youtube.com/playlist?list=PLCX3wwS3Gg4xfAHP_c5aGDzfO7r22u-ed>
-    - `6:21` バリデーションとは何なのか、現役エンジニアが解説【超入門編】
-    - `3:34` 【初心者向け】ハッシュ化と暗号化の違いとは？不可逆変換とは？
-    - `7:27` CSRFとは？ サイバー攻撃＆対策【分かりやすい解説シリーズ #58】【プログラミング】
-    - `8:03` SQLインジェクション【サイバー攻撃＆対策】【分かりやすい解説シリーズ #60】【プログラミング】
-    - `8:09` SSHとは？【分かりやすい解説シリーズ #65】【プログラミング】
-    - `4:56` 公開鍵認証とは？【分かりやすい解説シリーズ #24】【プログラミング】
+  - `1:59` 01_バリデーション
+    - <https://www.youtube.com/watch?v=COB3s1QYxTY>
+  - `1:22` 02_ハッシュ化と暗号化
+    - <https://www.youtube.com/watch?v=Ke4JxvRsUy4>
+  - `2:17` 03_CSRF
+    - <https://www.youtube.com/watch?v=ibFNAPHJNvg>
+  - `3:35` 02_SQLインジェクション
+    - <https://www.youtube.com/watch?v=crigrYVV3D0>
+  - `2:00` 04_SSH
+    - <https://www.youtube.com/watch?v=ilcAu6ZFjPg>
+  - `1:56` 05_公開鍵認証
+    - <https://www.youtube.com/watch?v=mLGyq6qzlPA>
 
 ## 資料
 

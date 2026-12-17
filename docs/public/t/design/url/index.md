@@ -10,8 +10,8 @@ URLとは「Uniform Resource Locator（ユニフォームリソースロケー�
 主にhttpから始まるWebページの住所のようなものと覚えておきましょう。  
 例えばGoogleのトップページであれば <https://www.google.com/> になります。
 
-- URLとは？【分かりやすい解説シリーズ #9】【プログラミング】
-  - <https://youtu.be/JFmWFh9S4Gs>
+- `2:57` 17_URL
+  - <https://www.youtube.com/watch?v=0k_Umw_wi4g>
 - URLの基礎
   - <https://blog.senseshare.jp/url-basic.html>
 

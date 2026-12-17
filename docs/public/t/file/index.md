@@ -14,11 +14,12 @@
 XML・CSV・JSON・画像(JPG・PNG・GIF・WEBP・SVG) について学習しましょう。
 
 - 動画
-  - <https://youtube.com/playlist?list=PLCX3wwS3Gg4yh-k4eOBoRq1Muco5ianO8>
-    - `8:07` XMLとは？8分でわかるXML形式データの使い方入門
-    - `11:48` CSVファイルとは？CSV形式の基本から作成方法を完全解説！
-    - `8:04` JSONとは？8分でわかるJSON形式データの使い方入門
-    - `20:10` Webやブログで重要なJPG・PNG・WEBPなどの【画像拡張子】の特徴や違い＆その使い方を徹底解説！
+  - `2:28` 01_XMLとは
+    - <https://www.youtube.com/watch?v=KW8yElEXOGI>
+  - `1:53` 02_JSONとは
+    - <https://www.youtube.com/watch?v=DQo8nub4Z90>
+  - `4:19` 03_画像の拡張子
+    - <https://www.youtube.com/watch?v=Sqi3u0g1kt0>
 
 ## ファイルの種類
 

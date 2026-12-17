@@ -256,12 +256,12 @@
     - <https://employment.en-japan.com/tenshoku-daijiten/43422/>
 - 知識
   - 設計
-    - 【動画】システム設計の流れ｜基本設計と詳細設計の違いや、設計書の書き方を解説！設計書テンプレートあり
-      - <https://youtu.be/OXJtc_aBm9M>
+    - 【動画】`7:21` 01_システム設計の流れ
+      - <https://www.youtube.com/watch?v=sTwj84GemFg>
     - 【動画】テスト工程入門！単体テスト・結合テストの違いや仕様書の書き方【テンプレートつき】
       - <https://youtu.be/BYNE0suKDZI>
-    - 【動画】UMLとは？クラス図・シーケンス図など種類や書き方、ツールを解説！【統一モデリング言語】UML入門
-      - <https://youtu.be/EvO_BvCJUCA>
+    - 【動画】`2:17` 16_UML
+      - <https://www.youtube.com/watch?v=th06QK2_ebo>
       - 実業務で [PlantUML](./../plantuml/index.md) を用いて書いていたこともありました。
     - 詳細設計における成果物一覧と書き方（詳細設計書サンプルあり）
       - <https://pm-rasinban.com/dd-write>
