@@ -31,17 +31,54 @@
 ## 動画
 
 - HTML講座
-  - <https://www.youtube.com/playlist?list=PLwM1-TnN_NN457PTxsvNXxVxN8fkbYHKU>
+  - `2:30` 01_HTMLの要素
+    - <https://www.youtube.com/watch?v=B-NCKju2nX0>
+  - `2:15` 02_HTMLの属性
+    - <https://www.youtube.com/watch?v=_gCdCjD-i7M>
+  - `2:09` 03_ブラウザによる違い
+    - <https://www.youtube.com/watch?v=cFm2pGzsf5U>
+  - `2:25` 04_実際にマークアップ
+    - <https://www.youtube.com/watch?v=0aMsBE8ibVw>
 - CSS講座
-  - <https://www.youtube.com/playlist?list=PLwM1-TnN_NN5jWN09yjtxWng2XZa88ate>
+  - `2:18` 05_CSSの基本構文
+    - <https://www.youtube.com/watch?v=u2LBngj6NIc>
+  - `2:52` 06_CSSのプロパティと値
+    - <https://www.youtube.com/watch?v=4V_3GsEXrzo>
+  - `3:18` 07_CSSのセレクター
+    - <https://www.youtube.com/watch?v=qGgfPAIrHv8>
+  - `2:36` 08_カスケードと詳細度と継承
+    - <https://www.youtube.com/watch?v=AsZtP4V9t6k>
+  - `2:49` 09_ボックスモデル
+    - <https://www.youtube.com/watch?v=_qWBEA6QsiI>
+  - `2:24` 10_フレックスボックス
+    - <https://www.youtube.com/watch?v=wp8VLwjAZPs>
+  - `1:59` 11_flexプロパティ
+    - <https://www.youtube.com/watch?v=QLLgq5jzI7I>
 - JavaScript講座
-  - <https://www.youtube.com/playlist?list=PLwM1-TnN_NN7-zdRV8YsGUB82VVhfYiWW>
-- PHPプログラミング入門講座🔰【初心者でも1時間で学べるPHP入門！フル字幕】
-  - <https://youtu.be/J_pASVQXElA>
-- 【基本知識】GitHubとは？できることや基礎用語を解説！
-  - <https://youtu.be/yzNPC_QzgFM>
-- 【Git入門】Git + Github使い方入門講座
-  - <https://youtu.be/LDOR5HfI_sQ>
+  - `3:42` 12_JavaScriptが必要な理由
+    - <https://www.youtube.com/watch?v=qMkEQC3sM94>
+  - `3:12` 13_JavaScriptの働き
+    - <https://www.youtube.com/watch?v=1tr_94HGeNs>
+  - `2:30` 14_オブジェクトとプロパティとメソッド
+    - <https://www.youtube.com/watch?v=pS534KHSYFU>
+  - `2:24` 15_オブジェクトをコードで書く
+    - <https://www.youtube.com/watch?v=rRUHSBRXDdo>
+  - `2:52` 16_変数とvar・let・const
+    - <https://www.youtube.com/watch?v=mbPFOALFLVQ>
+  - `2:27` 17_関数
+    - <https://www.youtube.com/watch?v=79MytFxEkd0>
+  - `2:59` 18_匿名関数・高階関数・コールバック関数
+    - <https://www.youtube.com/watch?v=q_u7zk9Kl_c>
+  - `3:46` 19_WebAPIとasync・await
+    - <https://www.youtube.com/watch?v=uVWl3xYwoXU>
+  - `4:03` 20_ユーザーのリストを作る
+    - <https://www.youtube.com/watch?v=jTWr2vCFdQQ>
+- `20:20` 3_PHP入門
+  - <https://www.youtube.com/watch?v=Z0fO5CEx8T4>
+- `3:57` 21_GitHubでできることと用語
+  - <https://www.youtube.com/watch?v=CE9tCF1Pd-U>
+- `10:13` GitとGitHubの操作
+  - <https://www.youtube.com/watch?v=GH-SkcYB3bo>
 
 ## サイト
 

@@ -2,26 +2,36 @@
 
 ## 動画学習
 
-- 動画
-  - <https://www.youtube.com/playlist?list=PLCX3wwS3Gg4woCtbeXq9KTT4_HevW-vVz>
-    - `11:58` テスト入門講座01 テストの概要・流れ・前提知識
-    - `13:42` テスト入門講座02 テストケース設計のコツ・ポイント
-    - `6:58` テスト入門講座03 テストデータ作成のコツ・ポイント
-    - `9:13` テスト入門講座04 テスト自動化！JUnitの使い方
-    - `19:24` テスト入門講座05 バッチ処理のテスト自動化！生産性を劇的に上げるDBUnitの使い方
-    - `10:51` 【開発実況シリーズ】Web日報登録システムを作る #17 検証フェーズ編【プログラミング】
-  - ブラックボックステストとは
-    - <https://youtu.be/05iyTsuhahk>
-  - ホワイトボックステストとは？ブラックボックステストとの違い
-    - <https://youtu.be/H__gN5Jpuvk>
-  - JSTQB （ソフトウェアテスト資格）
-    - `4:00` JSTQBとは　勉強方法 <削除されているようです>
-    - `12:15` JSTQB 1章 テストの基礎 <https://www.youtube.com/watch?v=2yGfVpAvwJ0>
-    - `11:58` JSTQB 2章 ソフトウェア開発ライフサイクル全体を通してのテスト <https://www.youtube.com/watch?v=fUCjXxAOxlc>
-    - `10:47` JSTQB 3章 静的テスト <https://www.youtube.com/watch?v=8EVtxtGHh1U>
-    - `10:02` JSTQB 4章 テスト技法 <https://www.youtube.com/watch?v=DrlItiYldVc>
-    - `21:06` JSTQB 5章 テストマネジメント <https://www.youtube.com/watch?v=w09dxuiLxEQ>
-    - `10:36` JSTQB 6章 テスト支援ツール <https://www.youtube.com/watch?v=Rm1ZMYEL2hE>
+- 動画（テスト入門）
+  - `3:14` 01_テストの概要と流れ
+    - <https://www.youtube.com/watch?v=4ig1b-_C5tg>
+  - `4:09` 02_テストケースの設計
+    - <https://www.youtube.com/watch?v=pWns-e0WT2k>
+  - `2:29` 03_テストデータの作り方
+    - <https://www.youtube.com/watch?v=QiEnbuyle90>
+  - `3:05` 04_JUnitの使い方
+    - <https://www.youtube.com/watch?v=0q8aJtTXFWE>
+  - `3:50` 05_DBUnitの使い方
+    - <https://www.youtube.com/watch?v=q25gqyVTryU>
+  - `3:14` 06_検証フェーズの進め方
+    - <https://www.youtube.com/watch?v=JgB1BVrefAY>
+  - `2:28` 07_ブラックボックステスト
+    - <https://www.youtube.com/watch?v=Ta0jmKY81Dw>
+  - `2:01` 08_ホワイトボックステスト
+    - <https://www.youtube.com/watch?v=bb1zsAASKHc>
+- 動画（JSTQB）
+  - `3:38` 09_JSTQB 1章 テストの基礎
+    - <https://www.youtube.com/watch?v=T-EYN90YVOk>
+  - `3:28` 10_JSTQB 2章 開発ライフサイクルとテスト
+    - <https://www.youtube.com/watch?v=S4_EPDzJ_jo>
+  - `3:05` 11_JSTQB 3章 静的テスト
+    - <https://www.youtube.com/watch?v=N2Bgt8Dgpm0>
+  - `5:13` 12_JSTQB 4章 テスト技法
+    - <https://www.youtube.com/watch?v=b023hyURh64>
+  - `8:37` 13_JSTQB 5章 テストマネジメント
+    - <https://www.youtube.com/watch?v=lqXuy2I0U0U>
+  - `4:59` 14_JSTQB 6章 テスト支援ツール
+    - <https://www.youtube.com/watch?v=cFw75sB4wiM>
 
 動画内でJavaの場合は「JUnit」を使っていますが  
 PHPでは「PHPUnit」を使用します。  
