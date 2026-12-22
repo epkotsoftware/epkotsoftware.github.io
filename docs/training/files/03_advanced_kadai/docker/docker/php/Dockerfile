@@ -1,4 +1,4 @@
-FROM php:8.5.13-apache
+FROM php:8.5-apache
 # composer php.iniをコピー
 COPY ./php.ini /usr/local/etc/php/
 # composer インストール (マルチステージビルド)
