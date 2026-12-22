@@ -447,9 +447,8 @@ h1{font-size:28pt;margin-bottom:8mm}
 <h1 id="welcome-title">AIを使いはじめる。</h1>
 <p class="welcome-subtitle">選び方と設定から、アプリ作り・勉強まで。</p>
 <p class="welcome-copy" id="welcome-audience">これからAIを使い始める方に向けた入門資料です。<br>すでにアプリ開発でAIを使いこなしている方は対象としていません。</p>
-
-<p class="welcome-date"><time datetime="2026-10-01">2026年10月1日</time>時点の最新情報です。</p>
-<p class="welcome-copy welcome-update">AIの情報は、数週間で大きく変わります。<br>この資料は作成時点の最新ですが、読んでいる日にも最新とは限りません。<br>AIの時代だからこそ、自分で調べて確かめる習慣を大切にしてください。<br><br>AstraやFable 5.1が9月に登場して以来、AIへの指示の出し方も変わっています。<br>2026年8月以前の記事に載っている指示文は使わないでください。<br><br>プログラミング言語の古いバージョン向けの資料と同じで無駄になります。<br>9月下旬にも、新しいモデルが登場しました。<br><span class="keep">Opus 5.5</span>・<span class="keep">Sonnet 5.5</span>・<span class="keep">GPT-6.1 Sol</span>です。<br>使うモデル名と記事の日付を確認し、必ず最新の公式情報を調べてください。<a href="https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra" target="_blank" rel="noopener noreferrer">公式解説</a></p>
+<p class="welcome-date"><time datetime="2026-12-22">2026年12月22日</time>時点の最新情報です。</p>
+<p class="welcome-copy welcome-update">AIの情報は、数週間で大きく変わります。<br>この資料は作成時点の最新ですが、読んでいる日にも最新とは限りません。<br>AIの時代だからこそ、自分で調べて確かめる習慣を大切にしてください。<br><br>AstraやFable 5.1が9月に登場して以来、AIへの指示の出し方も変わっています。<br>2026年12月より前の記事に載っている指示文は使わないでください。<br><br>プログラミング言語の古いバージョン向けの資料と同じで無駄になります。<br>12月には、<a href="https://www.anthropic.com/claude-opus-5-6" target="_blank" rel="noopener noreferrer">Opus 5.6とSonnet 5.6</a>が登場しました。<br>使うモデル名と記事の日付を確認し、必ず最新の公式情報を調べてください。<a href="https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra" target="_blank" rel="noopener noreferrer">公式解説</a></p>
 <p class="liability-note" id="welcome-liability">この資料・掲載コード・AIの出力の利用は、利用者つまりあなた自身の判断と責任で行ってください。<br><strong>利用料金・追加請求、データの消失・破損、情報漏えい、第三者とのトラブルなど、これらの利用に関連して生じた費用・損害・不利益について、作成者は一切責任を負いません。</strong></p>
 <a class="welcome-enter" id="welcome-enter" href="#guide-content">内容を見る<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
 </div>
@@ -487,32 +486,30 @@ h1{font-size:28pt;margin-bottom:8mm}
 <h2 id="models-title">AIモデル</h2>
 <section class="company" aria-labelledby="openai">
 <h2 id="openai">OpenAI</h2>
-<ul class="models"><li>Astra</li><li>Sol</li><li>Luna</li></ul>
+<ul class="models"><li>GPT-6.3 Astra</li><li>GPT-6.2 Sol</li><li>GPT-6 Luna</li></ul>
 </section>
 <section class="company" aria-labelledby="anthropic">
 <h2 id="anthropic">Anthropic</h2>
-<ul class="models"><li>Fable</li><li>Opus</li><li>Sonnet</li></ul>
+<ul class="models"><li>Fable 5.2</li><li>Opus 5.6</li><li>Sonnet 5.6</li></ul>
 </section>
 </div>
 </section>
 <section class="section conditions" id="conditions" aria-labelledby="conditions-title">
 <div class="content">
 <h2 id="conditions-title">AstraとFableは、<span class="emphasis">無料プランの対象外。</span></h2>
-<p class="lead">利用枠の消費が大きく、早く上限に達しやすいモデルです。</p>
+<p class="lead">Fableは利用枠の消費が大きく、早く上限に達しやすいモデルです。</p>
 <div class="plans">
 <section class="plan" aria-labelledby="astra">
-<h3 id="astra"><a href="https://help.openai.com/en/articles/20001354-GPT-5.6" target="_blank" rel="noopener noreferrer" aria-label="Astraの公式利用条件">Astra</a></h3>
+<h3 id="astra"><a href="https://help.openai.com/ja-jp/articles/20001354-choosing-a-model-in-chatgpt" target="_blank" rel="noopener noreferrer" aria-label="Astraの公式利用条件">GPT-6.3 Astra</a></h3>
 <dl>
-<div><dt>ChatでAstra</dt><dd>ChatGPT Proが必要</dd></div>
-<div><dt>Work・Codex</dt><dd>Plusも対象</dd></div>
+<div><dt>ChatGPT</dt><dd>ChatとWorkが統合された画面では、Plus・Proで選べる場合があります</dd></div>
+<div><dt>Work・Codex</dt><dd>Plus・Proで利用可能</dd></div>
 </dl>
 
 <div class="pricing">
-
-<h4><a href="https://learn.chatgpt.com/docs/pricing" target="_blank" rel="noopener noreferrer">ChatGPTの月額料金</a></h4>
-
+<h4><a href="https://chatgpt.com/ja-JP/pricing/" target="_blank" rel="noopener noreferrer">ChatGPTの月額料金</a></h4>
 <dl class="price-list">
-<div><dt>Plus</dt><dd>20<span> 米ドル</span></dd></div>
+<div><dt>Plus</dt><dd>3,000<span> 円</span></dd></div>
 <div><dt>Pro 100</dt><dd>100<span> 米ドル</span></dd></div>
 <div><dt>Pro 200</dt><dd>200<span> 米ドル</span></dd></div>
 <div><dt>Pro 500</dt><dd>500<span> 米ドル</span></dd></div>
@@ -520,65 +517,58 @@ h1{font-size:28pt;margin-bottom:8mm}
 </div>
 </section>
 <section class="plan" aria-labelledby="fable">
-<h3 id="fable"><a href="https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan" target="_blank" rel="noopener noreferrer" aria-label="Fableの公式利用条件">Fable</a></h3>
+<h3 id="fable"><a href="https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan" target="_blank" rel="noopener noreferrer" aria-label="Fableの公式利用条件">Fable 5.2</a></h3>
 <dl>
 <div><dt>Claude Pro</dt><dd>月額料金とは別にクレジットが必要</dd></div>
-<div><dt>Claude Max</dt><dd>契約内で利用可能<br>週の利用上限の<span class="keep">50%まで</span></dd></div>
+<div><dt>Max・Ultra</dt><dd>契約内で利用可能<br>週の利用上限の<span class="keep">50%まで</span></dd></div>
 </dl>
 <div class="pricing">
-<h4><a href="https://claude.com/pricing" target="_blank" rel="noopener noreferrer">Claudeの月額料金</a></h4>
+<h4><a href="https://claude.com/ja/pricing" target="_blank" rel="noopener noreferrer">Claudeの月額料金（税込み）</a></h4>
 <dl class="price-list">
-<div><dt>Pro</dt><dd>20<span> 米ドル</span></dd></div>
-<div><dt>Max 5x</dt><dd>100<span> 米ドル</span></dd></div>
-<div><dt>Max 20x</dt><dd>200<span> 米ドル</span></dd></div>
+<div><dt>Pro</dt><dd>22<span> 米ドル</span></dd></div>
+<div><dt>Max</dt><dd>110<span> 米ドル</span></dd></div>
+<div><dt>Ultra</dt><dd>220<span> 米ドル</span></dd></div>
 </dl>
 </div>
 </section>
 </div>
-<p class="price-note"><a href="https://help.openai.com/en/articles/9793128-about-chatgpt-pro-plans" target="_blank" rel="noopener noreferrer">ChatGPTの<span class="keep">Pro 200</span>を新しく契約すると、以前の<span class="keep">「Plusの20倍」</span>より<span class="keep">利用枠が少なくなります</span></a>。<br><a href="https://chatgpt.com/ja-JP/pricing/" target="_blank" rel="noopener noreferrer"><span class="keep">ChatGPT Pro</span>のChatでは、<span class="keep">GPT-5.6 Sol</span>が無制限です</a><span class="keep">（合理的な範囲で）。</span><br>Work・Codexで使うと、利用枠を消費します。<br>Fableを<span class="keep">Claude Pro</span>で使う追加クレジットは別料金です。</p>
+<p class="price-note"><a href="https://help.openai.com/en/articles/9793128-about-chatgpt-pro-plans" target="_blank" rel="noopener noreferrer">ChatGPT Proの3プラン</a>は、週ごとの利用枠が異なります。<a href="https://chatgpt.com/ja-JP/pricing/" target="_blank" rel="noopener noreferrer">日本向けの月額料金</a>は16,800円からです。<br>Fableを<span class="keep">Claude Pro</span>で使う追加クレジットは別料金です。</p>
 </div>
 </section>
-
-<!-- 公式情報確認日：2026-10-01。合意した内容は新しいsectionとして追記する。 -->
-
+<!-- 公式情報確認日：2026-12-22。合意した内容は新しいsectionとして追記する。 -->
 <section class="section comparison" id="comparison" aria-labelledby="comparison-title">
 <h2 id="comparison-title">無料プランとエントリープランの違い</h2>
 <div class="compare-grid">
 <section class="compare-card" aria-labelledby="compare-openai">
-<h3 id="compare-openai"><a href="https://help.openai.com/en/articles/20001354-GPT-5.6" target="_blank" rel="noopener noreferrer">ChatGPT</a></h3>
+<h3 id="compare-openai"><a href="https://help.openai.com/ja-jp/articles/20001354-choosing-a-model-in-chatgpt" target="_blank" rel="noopener noreferrer">ChatGPT</a></h3>
 <table>
 <thead><tr><th scope="col">項目</th><th scope="col">Free</th><th scope="col">Plus</th></tr></thead>
 <tbody>
-<tr><th scope="row">月額</th><td>無料</td><td><strong>20米ドル</strong></td></tr>
-<tr><th scope="row">主な会話<span class="keep">モデル</span></th><td>GPT-5.6 Luna</td><td><strong>GPT-5.6 Sol</strong></td></tr>
-<tr><th scope="row">Work・Codexの<span class="keep">モデル</span></th><td>GPT-6 Luna<br>アプリ版で<br>対応</td><td>GPT-6.1 Sol<br>GPT-6 Luna<br>など</td></tr>
-<tr><th scope="row">ChatのAstra</th><td>使えない</td><td>使えない<br>Proが必要</td></tr>
+<tr><th scope="row">月額</th><td>無料</td><td><strong>3,000円</strong></td></tr>
+<tr><th scope="row">主な会話<span class="keep">モデル</span></th><td>GPT-6 Luna</td><td><strong>GPT-6.2 Sol</strong></td></tr>
+<tr><th scope="row">Codexの<span class="keep">モデル</span></th><td>GPT-6 Luna<br>アプリ版で<br>順次提供</td><td>GPT-6.2 Sol<br>GPT-6 Luna<br>など</td></tr>
+<tr><th scope="row">ChatのAstra</th><td>使えない</td><td>統合された画面では選べる場合あり</td></tr>
 <tr><th scope="row">Work・CodexのAstra</th><td>使えない</td><td><strong>使える</strong></td></tr>
 </tbody>
 </table>
 </section>
 <section class="compare-card" aria-labelledby="compare-claude">
-<h3 id="compare-claude"><a href="https://claude.com/pricing" target="_blank" rel="noopener noreferrer">Claude</a></h3>
+<h3 id="compare-claude"><a href="https://claude.com/ja/pricing" target="_blank" rel="noopener noreferrer">Claude</a></h3>
 <table>
 <thead><tr><th scope="col">項目</th><th scope="col">Free</th><th scope="col">Pro</th></tr></thead>
 <tbody>
-<tr><th scope="row">月額</th><td>無料</td><td><strong>20米ドル</strong></td></tr>
-
-<tr><th scope="row">主な会話<span class="keep">モデル</span></th><td>Sonnet 5.5</td><td>Sonnet 5.5<br>Opus 5.5</td></tr>
+<tr><th scope="row">月額</th><td>無料</td><td><strong>22米ドル</strong><br>税込み</td></tr>
+<tr><th scope="row">主な会話<span class="keep">モデル</span></th><td>Sonnet 5.6</td><td>Sonnet 5.6<br>Opus 5.6</td></tr>
 <tr><th scope="row">利用量</th><td>上限あり</td><td>Freeより多い<br>上限あり</td></tr>
 <tr><th scope="row">Claude Code</th><td>使えない</td><td><strong>使える</strong></td></tr>
 <tr><th scope="row">Fable</th><td>使えない</td><td>追加クレジットが必要</td></tr>
-
 </tbody>
 </table>
 </section>
 </div>
-<p class="comparison-note"><span class="keep">GPT-6.1 Sol</span>と<span class="keep">GPT-6 Luna</span>は、WorkとCodexで使います。<br><a href="https://openai.com/index/introducing-gpt-6-1-sol/" target="_blank" rel="noopener noreferrer">通常のChatでは、まだ使えません</a>。</p>
+<p class="comparison-note">ChatとWorkのタブが分かれている場合、Plusでは<a href="https://help.openai.com/ja-jp/articles/20001354-choosing-a-model-in-chatgpt" target="_blank" rel="noopener noreferrer">GPT-6.3 AstraをWorkまたはCodexで選びます</a>。</p>
 <p class="billing-note"><strong>従量課金のほうが安いのでは？という考えは捨てましょう。</strong><br>貴方の予算を一瞬でオーバーし青ざめることになります。</p>
-
-<p class="comparison-note">有料でも利用上限があります。料金・モデルは頻繁に変わるため、利用前に公式情報をご確認ください。（2026年10月1日確認）</p>
-
-
+<p class="comparison-note">有料でも利用上限があります。料金・モデルは頻繁に変わるため、利用前に公式情報をご確認ください。（2026年12月22日確認）</p>
 </section>
 <section class="section comparison usage-guide" id="usage-guide" aria-labelledby="usage-title">
 <h2 id="usage-title">無料と有料、どう違う？</h2>
@@ -590,7 +580,7 @@ h1{font-size:28pt;margin-bottom:8mm}
 <li>分からないことを聞く</li>
 <li>文章を作ってもらう・直してもらう<br>例：メール、A4数枚程度の案内文、議事録から作る報告書</li>
 <li>コードを作ってもらう・直してもらう<br>例：簡単なWebページ、電卓、ToDoリストのコード一式</li>
-<li><a href="https://learn.chatgpt.com/docs/pricing" target="_blank" rel="noopener noreferrer">Codex</a>でファイルを直接編集する<br>例：ToDoリストに検索欄を付け、動くか確認してもらう</li>
+<li><a href="https://learn.chatgpt.com/ja-JP/docs/pricing" target="_blank" rel="noopener noreferrer">Codex</a>でファイルを直接編集する（アプリ版で順次提供）<br>例：ToDoリストに検索欄を付け、動くか確認してもらう</li>
 <li><a href="https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq" target="_blank" rel="noopener noreferrer">ChatGPT</a>で画像を作る<br>例：カフェの紹介ページに使うコーヒーのイラスト</li>
 </ul>
 <p class="usage-note">長いものや複雑なものは、分けて作り、修正を重ねます。<br>チャットで受け取ったコードは、自分でVS Codeなどにコピーして使います。</p>
@@ -599,10 +589,10 @@ h1{font-size:28pt;margin-bottom:8mm}
 <p class="usage-label">有料プラン</p>
 <h3 id="usage-paid">無料プランでできることに加えて</h3>
 <ul class="usage-list">
-<li>Claude Pro：<a href="https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork" target="_blank" rel="noopener noreferrer">Cowork</a>が使える<br>指定フォルダーの議事録3件を読み、決まったこと・担当者・期限をまとめたWordファイルの<span class="keep">作成まで頼める</span><br>画面に「Cowork」がないときは、<span class="keep">通常の会話で頼める</span></li>
+<li>Claude Pro：<a href="https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork" target="_blank" rel="noopener noreferrer">Cowork</a>が使える<br>指定フォルダーの議事録3件を読み、決まったこと・担当者・期限をまとめたWordファイルの<span class="keep">作成まで頼める</span><br>チャットとCoworkが統合されている場合は、同じ入力欄から頼める</li>
 <li>Claude Pro：<a href="https://code.claude.com/docs/en/overview" target="_blank" rel="noopener noreferrer">Claude Code</a>が使える<br>Claudeの開発ツールで、ToDoリストのファイルに検索欄を追加し、動くか確認するところまで頼める</li>
 <li>ChatGPT Plus：<a href="https://learn.chatgpt.com/docs/pricing" target="_blank" rel="noopener noreferrer">Codexの作業中に画像生成も使える</a><br>カフェの紹介ページを編集しながら、コーヒーのイラスト作成とページへの配置もまとめて頼める</li>
-<li>ChatGPT Pro：<a href="https://help.openai.com/en/articles/20001530-getting-started-with-your-dot" target="_blank" rel="noopener noreferrer">dots</a>が使える<br>目標と任せる範囲を伝えておくと、つないだアプリを使って、離れている間も作業を進める<span class="keep">AIエージェント</span></li>
+<li>ChatGPT Plus・Pro：<a href="https://help.openai.com/en/articles/20001530-getting-started-with-your-dot" target="_blank" rel="noopener noreferrer">dots</a>が使える（対象の18歳以上のユーザー）<br>目標と任せる範囲を伝えておくと、つないだアプリを使って、離れている間も作業を進める<span class="keep">AIエージェント</span></li>
 </ul>
 </section>
 </div>
@@ -634,11 +624,10 @@ h1{font-size:28pt;margin-bottom:8mm}
 <div class="setup-os">
 <h4>ChatGPT・Codex</h4>
 <ol>
-<li><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a>を開き、プロフィールアイコン → <strong>「設定」</strong> → <strong>「データコントロール」</strong>。</li>
-<li><strong>「すべての人のためにモデルを改善する」</strong>をオフにします。</li>
-<li><strong>「完了」</strong>を押します。</li>
+<li><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a>を開き、プロフィールアイコン → <strong>「設定」</strong> → <strong>「データ管理」</strong>。</li>
+<li><strong>「すべてのユーザー向けにモデルを改善する」</strong>（または「すべての人のためにモデルを改善する」）をオフにします。</li>
 </ol>
-<p>同じアカウントで使うCodexの会話にも反映されます。<a href="https://help.openai.com/ja-jp/articles/7730893-data-controls-faq" target="_blank" rel="noopener noreferrer">設定の手順</a>・<a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan" target="_blank" rel="noopener noreferrer">Codexへの適用</a></p>
+<p>同じアカウントで使うCodexの会話にも反映されます。<a href="https://help.openai.com/ja-jp/articles/7730893-data-controls-faq" target="_blank" rel="noopener noreferrer">設定の手順</a>・<a href="https://help.openai.com/ja-jp/articles/5722486-how-your-data-is-used-to-improve-model-performance" target="_blank" rel="noopener noreferrer">Codexへの適用</a></p>
 </div>
 <div class="setup-os">
 <h4>Claude・Claude Code</h4>
@@ -649,7 +638,6 @@ h1{font-size:28pt;margin-bottom:8mm}
 <p>同じ個人アカウントで使うClaude Codeにも適用されます。<a href="https://privacy.claude.com/ja/articles/12109829-モデル改善のプライバシー設定を変更するにはどうすればよいですか" target="_blank" rel="noopener noreferrer">公式の手順</a></p>
 </div>
 </div>
-<details><summary>Codexの「環境を含める」設定も確認する</summary><p><a href="https://chatgpt.com/codex/settings/general" target="_blank" rel="noopener noreferrer">Codexの設定</a>に<strong>「環境を含める」</strong>（英語表示では <span class="keep">Include environments</span>）がある場合は、オフにします。環境全体を学習に使えるようにする設定で、ChatGPTの会話の設定とは別です。<a class="keep" href="https://help.openai.com/ja-jp/articles/5722486-how-your-data-is-used-to-improve-model-performance" target="_blank" rel="noopener noreferrer">公式の説明</a></p></details>
 <p class="setup-rule"><strong>オフにしても、情報の送信や保存がなくなるわけではありません。</strong><br>個人情報や秘密情報は、引き続き入力しません。</p>
 </section>
 
@@ -670,7 +658,7 @@ h1{font-size:28pt;margin-bottom:8mm}
 <p class="usage-label">03　Codexを開いて設定する</p>
 <h3 id="setup-permissions-title">作業フォルダと作業範囲を選ぶ。</h3>
 <ol>
-<li><strong>Codex</strong>を開きます。</li>
+<li>ChatGPTのデスクトップアプリで<strong>Codex</strong>を選びます。</li>
 <li>Windowsは <kbd>Ctrl</kbd> ＋ <kbd>O</kbd>、Macは <kbd>⌘</kbd> ＋ <kbd>O</kbd> を押します。「デスクトップ」→「AI練習」を選んで開きます。</li>
 <li>作業フォルダが<strong>「AI練習」</strong>になっていることを確認します。</li>
 <li>入力欄の左下から<strong>権限メニュー</strong>を開きます。下の図では<strong>「代わりに承認」</strong>の部分です。</li>
@@ -688,45 +676,39 @@ h1{font-size:28pt;margin-bottom:8mm}
 </div>
 </figure>
 <div class="setup-explanation">
-<p><strong>作業の許可を、どこまでAIに任せるかを<span class="keep">選びます。</span></strong>「代わりに承認」では、安全でない可能性があると検出された操作だけ確認が入ります。<br>練習では、<strong>「承認を求める」</strong>に<span class="keep">切り替えます。</span><br>はじめて使うときは、メニューに<strong class="keep">「承認を求める」</strong>だけが表示されます。<br>その場合は、そのまま進めます。</p>
+<p><strong>作業の許可を、どこまでAIに任せるかを<span class="keep">選びます。</span></strong>「代わりに承認」では、安全でない可能性があると検出された操作だけ確認が入ります。<br>練習では、<strong>「承認を求める」</strong>に<span class="keep">切り替えます。</span><br>初期設定では「代わりに承認」が選ばれている場合があります。すでに「承認を求める」なら、そのまま進めます。</p>
 </div>
 <p class="setup-rule">AIが作業できる範囲を制限するのが<strong>「サンドボックス」</strong>です。「代わりに承認」でも、この制限は残ります。<br><strong>今回の練習では「フルアクセス」を選びません。</strong></p>
 <details><summary>AIに任せる範囲の違い</summary>
 <p><strong>承認を求める</strong><br>外部ファイルの編集やインターネットの利用について、常に確認を求めます。</p>
 <p><strong>代わりに承認</strong><br>安全でない可能性があると検出された操作についてのみ確認を求めます。</p>
 <p><strong>フルアクセス</strong><br>インターネットとコンピューター上のすべてのファイルに無制限でアクセスします。</p>
-<p>「代わりに承認」と「フルアクセス」は、アプリの設定で有効にすると、メニューに<span class="keep">表示されます。</span><a class="keep" href="https://learn.chatgpt.com/docs/permission-modes" target="_blank" rel="noopener noreferrer">公式の説明</a></p>
+<p>選べる項目は、アプリのバージョンや設定によって異なります。<a href="https://learn.chatgpt.com/ja-JP/docs/permission-modes" target="_blank" rel="noopener noreferrer">公式の説明</a></p>
 </details>
 <details><summary>Windowsでサンドボックスの初期設定が出たら</summary><p>Codexから始めたサンドボックス設定であることを確認し、案内に沿って進めます。初回はWindowsの管理者による許可が必要になることがあります。設定に失敗したら、表示されたエラーを確認します。<a href="https://learn.chatgpt.com/docs/windows/windows-sandbox" target="_blank" rel="noopener noreferrer">公式の対処方法</a></p></details>
 </section>
 
 <section class="setup-step" id="setup-model" aria-labelledby="setup-model-title">
 <p class="usage-label">04　最初に使うモデルを選ぶ</p>
-
-<h3 id="setup-model-title">この練習では、<span class="keep">GPT-6.1 Sol</span>を選びます。</h3>
-
+<h3 id="setup-model-title">この練習では、<span class="keep">GPT-6.2 Sol</span>を選びます。</h3>
 <div class="setup-os-grid">
 <div class="setup-os">
 <h4>Codexでアプリを作る</h4>
 <ol>
 <li>入力欄の右下にある<strong>モデル名</strong>、または<strong>「思考量を選択」</strong>を押します。</li>
-
-<li>開いたメニューの<strong>モデル名</strong>か、その上の<strong>思考量（例：「極高」）</strong>を押し、<strong class="keep">「GPT-6.1 Sol」</strong>を選びます。</li>
+<li>開いたメニューの<strong>モデル名</strong>か、その上の<strong>思考量（例：「極高」）</strong>を押し、<strong class="keep">「GPT-6.2 Sol」</strong>を選びます。</li>
 <li><strong>思考量（考える強さ）</strong>は、変えずに始めます。</li>
 </ol>
 <p>入力欄に <code>/model</code> と入力して、モデル選択を開くこともできます。</p>
 <p>日常の作業や開発に向いた、公式のおすすめモデルの一つです。<a class="keep" href="https://learn.chatgpt.com/ja-JP/docs/models?surface=app" target="_blank" rel="noopener noreferrer">モデルと強さの説明</a></p>
-
 </div>
 <div class="setup-os">
 <h4>Claudeで相談する</h4>
-<p>入力欄のモデル名を押し、まず<strong>「Sonnet」</strong>を選びます。考える強さは初期設定から始めます。<a href="https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings" target="_blank" rel="noopener noreferrer">モデルの選び方</a></p>
+<p>入力欄のモデル名を押し、まず<strong>「Sonnet 5.6」</strong>を選びます。考える強さは初期設定から始めます。<a href="https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings" target="_blank" rel="noopener noreferrer">モデルの選び方</a></p>
 </div>
 </div>
 <p class="setup-rule">上の図の<strong>「Astra・極高」は表示例</strong>です。考える強さを上げるほど時間や利用枠を使うため、必要になってから上げます。</p>
-
-<details><summary><span class="keep">GPT-6.1 Sol</span>が見つからないとき</summary><p>モデルのメニューに<strong>「上級」</strong>があれば開きます。それでも見つからない場合は、<strong class="keep">「GPT-6 Sol」</strong>で始めます。どちらも選べない場合は、そのプランの標準モデルで始めます。選べるモデルや表示は、プランやアプリの更新で変わります。<a class="keep" href="https://learn.chatgpt.com/ja-JP/docs/models?surface=app" target="_blank" rel="noopener noreferrer">公式の画面案内</a></p></details>
-
+<details><summary><span class="keep">GPT-6.2 Sol</span>が見つからないとき</summary><p>モデルのメニューに<strong>「上級」</strong>または<strong>「詳細設定」</strong>（英語表示では <span class="keep">Advanced</span>）があれば開きます。それでも見つからない場合は、そのプランの標準モデルで始めます。選べるモデルや表示は、プランやアプリの更新で変わります。<a class="keep" href="https://learn.chatgpt.com/ja-JP/docs/models?surface=app" target="_blank" rel="noopener noreferrer">公式の画面案内</a></p></details>
 </section>
 
 <section class="setup-step" aria-labelledby="setup-send-title">
@@ -748,12 +730,12 @@ h1{font-size:28pt;margin-bottom:8mm}
 <details><summary>承認の画面が出たら</summary><p>事前の説明と同じ作業かを確認し、必要な操作だけ許可します。説明にない変更や外部送信は許可せず、実行前に説明させます。個人情報や秘密情報の送信は許可しません。</p></details>
 <p class="setup-stop"><strong>途中で止めるときは、停止ボタン（■）。</strong><br>停止しても、すでに作られたファイルや変更は残ります。続きを頼むときは、同じチャットへ送ります。</p>
 </section>
-<p class="comparison-note">フォルダーを開くキー操作：<a href="https://learn.chatgpt.com/docs/reference/commands" target="_blank" rel="noopener noreferrer">OpenAI公式資料</a>（2026年9月11日確認）</p>
+<p class="comparison-note">フォルダーを開くキー操作：<a href="https://learn.chatgpt.com/docs/reference/commands" target="_blank" rel="noopener noreferrer">OpenAI公式資料</a>（2026年12月22日確認）</p>
 </section>
 <section class="section comparison" id="free-app-example" aria-labelledby="free-app-title">
 <h2 id="free-app-title">Plusを使ったアプリ作りの練習例</h2>
 <p class="practice-lead">ブラウザで動く「割り勘計算機」を作ります。<br>ChatGPT Plusで、アプリ版の<a href="https://learn.chatgpt.com/docs/pricing" target="_blank" rel="noopener noreferrer">Codex</a>を使います。</p>
-<a class="practice-download" id="warikan-download" download="割り勘計算機.html" href="data:text/html;charset=utf-8;base64,PCFkb2N0eXBlIGh0bWw+CjxodG1sIGxhbmc9ImphIj4KPGhlYWQ+CiAgPG1ldGEgY2hhcnNldD0idXRmLTgiPgogIDxtZXRhIG5hbWU9InZpZXdwb3J0IiBjb250ZW50PSJ3aWR0aD1kZXZpY2Utd2lkdGgsIGluaXRpYWwtc2NhbGU9MSI+CiAgPG1ldGEgaHR0cC1lcXVpdj0iQ29udGVudC1TZWN1cml0eS1Qb2xpY3kiIGNvbnRlbnQ9ImRlZmF1bHQtc3JjICdub25lJzsgc2NyaXB0LXNyYyAndW5zYWZlLWlubGluZSc7IHN0eWxlLXNyYyAndW5zYWZlLWlubGluZSc7IGJhc2UtdXJpICdub25lJzsgZm9ybS1hY3Rpb24gJ25vbmUnIj4KICA8bWV0YSBuYW1lPSJjb2xvci1zY2hlbWUiIGNvbnRlbnQ9ImxpZ2h0Ij4KICA8dGl0bGU+5Ymy44KK5YuY6KiI566X5qmfPC90aXRsZT4KICA8c3R5bGU+CiAgICAqIHsgYm94LXNpemluZzogYm9yZGVyLWJveDsgfQogICAgYm9keSB7IG1hcmdpbjogMDsgbWluLWhlaWdodDogMTAwdmg7IGJhY2tncm91bmQ6ICNmNWY1Zjc7IGNvbG9yOiAjMWQxZDFmOyBmb250LWZhbWlseTogLWFwcGxlLXN5c3RlbSwgQmxpbmtNYWNTeXN0ZW1Gb250LCAiU2Vnb2UgVUkiLCAiSGlyYWdpbm8gS2FrdSBHb3RoaWMgUHJvTiIsICJZdSBHb3RoaWMiLCBNZWlyeW8sIHNhbnMtc2VyaWY7IC13ZWJraXQtZm9udC1zbW9vdGhpbmc6IGFudGlhbGlhc2VkOyB9CiAgICBtYWluIHsgd2lkdGg6IG1pbig5NjBweCwgMTAwJSk7IG1hcmdpbjogMCBhdXRvOyBwYWRkaW5nOiA2NHB4IDI0cHggMzJweDsgfQogICAgaGVhZGVyIHsgbWFyZ2luLWJvdHRvbTogMzJweDsgfQogICAgaDEgeyBtYXJnaW46IDAgMCAxMnB4OyBmb250LXNpemU6IGNsYW1wKDM0cHgsIDV2dywgNTJweCk7IGxpbmUtaGVpZ2h0OiAxLjI7IGxldHRlci1zcGFjaW5nOiAtLjA1NWVtOyBmb250LXdlaWdodDogNzUwOyB9CiAgICBoZWFkZXIgcCB7IG1hcmdpbjogMDsgY29sb3I6ICM1MTUxNTQ7IGZvbnQtc2l6ZTogMTZweDsgbGluZS1oZWlnaHQ6IDEuODsgfQogICAgLmNhbGN1bGF0b3IgeyBkaXNwbGF5OiBncmlkOyBncmlkLXRlbXBsYXRlLWNvbHVtbnM6IDFmciAxZnI7IGdhcDogMjBweDsgYWxpZ24taXRlbXM6IHN0cmV0Y2g7IH0KICAgIGZvcm0sIC5yZXN1bHQgeyBtaW4td2lkdGg6IDA7IGJvcmRlci1yYWRpdXM6IDI0cHg7IHBhZGRpbmc6IDMycHg7IH0KICAgIGZvcm0geyBiYWNrZ3JvdW5kOiAjZmZmOyBib3JkZXI6IDFweCBzb2xpZCAjZTNlM2U4OyB9CiAgICAuZmllbGQgKyAuZmllbGQgeyBtYXJnaW4tdG9wOiAyMHB4OyB9CiAgICBsYWJlbCB7IGRpc3BsYXk6IGJsb2NrOyBtYXJnaW4tYm90dG9tOiAxMHB4OyBmb250LXNpemU6IDE1cHg7IGZvbnQtd2VpZ2h0OiA2NTA7IH0KICAgIC5pbnB1dC13cmFwIHsgcG9zaXRpb246IHJlbGF0aXZlOyB9CiAgICBpbnB1dCB7IHdpZHRoOiAxMDAlOyBoZWlnaHQ6IDY4cHg7IGJvcmRlcjogMXB4IHNvbGlkICM4Njg2OGI7IGJvcmRlci1yYWRpdXM6IDEycHg7IGJhY2tncm91bmQ6ICNmZmY7IGNvbG9yOiAjMWQxZDFmOyBwYWRkaW5nOiAxMnB4IDUycHggMTJweCAxNnB4OyBmb250OiBpbmhlcml0OyBmb250LXNpemU6IDI4cHg7IGZvbnQtd2VpZ2h0OiA2MDA7IGZvbnQtdmFyaWFudC1udW1lcmljOiB0YWJ1bGFyLW51bXM7IH0KICAgIGlucHV0OjpwbGFjZWhvbGRlciB7IGNvbG9yOiAjODY4NjhiOyBmb250LXdlaWdodDogNDAwOyBmb250LXNpemU6IDIwcHg7IH0KICAgIC51bml0IHsgcG9zaXRpb246IGFic29sdXRlOyByaWdodDogMThweDsgdG9wOiA1MCU7IHRyYW5zZm9ybTogdHJhbnNsYXRlWSgtNTAlKTsgY29sb3I6ICM1MTUxNTQ7IGZvbnQtc2l6ZTogMTdweDsgcG9pbnRlci1ldmVudHM6IG5vbmU7IH0KICAgIGlucHV0OmZvY3VzLXZpc2libGUsIGJ1dHRvbjpmb2N1cy12aXNpYmxlIHsgb3V0bGluZTogM3B4IHNvbGlkICMwMDcxZTM7IG91dGxpbmUtb2Zmc2V0OiA0cHg7IH0KICAgIGlucHV0W2FyaWEtaW52YWxpZD0idHJ1ZSJdIHsgYm9yZGVyOiAycHggc29saWQgI2I0MjMxODsgfQogICAgLmVycm9yIHsgbWFyZ2luOiA4cHggMCAwOyBjb2xvcjogI2I0MjMxODsgZm9udC1zaXplOiAxM3B4OyBsaW5lLWhlaWdodDogMS42OyB9CiAgICAuZXJyb3I6ZW1wdHkgeyBkaXNwbGF5OiBub25lOyB9CiAgICAuZm9ybS1ub3RlIHsgbWFyZ2luOiAxNnB4IDAgMjJweDsgY29sb3I6ICM2ZTZlNzM7IGZvbnQtc2l6ZTogMTNweDsgbGluZS1oZWlnaHQ6IDEuNzsgfQogICAgYnV0dG9uIHsgZm9udDogaW5oZXJpdDsgY3Vyc29yOiBwb2ludGVyOyB0b3VjaC1hY3Rpb246IG1hbmlwdWxhdGlvbjsgfQogICAgLmNhbGN1bGF0ZSB7IGRpc3BsYXk6IGJsb2NrOyB3aWR0aDogMTAwJTsgYm9yZGVyOiAwOyBib3JkZXItcmFkaXVzOiAxMnB4OyBwYWRkaW5nOiAxNnB4IDIwcHg7IGJhY2tncm91bmQ6ICMwMDY2Y2M7IGNvbG9yOiAjZmZmOyBmb250LXNpemU6IDE3cHg7IGZvbnQtd2VpZ2h0OiA2NTA7IH0KICAgIC5jYWxjdWxhdGU6aG92ZXIgeyBiYWNrZ3JvdW5kOiAjMDA1NWFhOyB9CiAgICAuY2FsY3VsYXRlOmFjdGl2ZSB7IGJhY2tncm91bmQ6ICMwMDRhOTU7IH0KICAgIC5jbGVhciB7IGRpc3BsYXk6IGJsb2NrOyBtYXJnaW46IDEycHggYXV0byAwOyBtaW4taGVpZ2h0OiA0NHB4OyBwYWRkaW5nOiAxMHB4IDE2cHg7IGJvcmRlcjogMDsgYm9yZGVyLXJhZGl1czogOHB4OyBiYWNrZ3JvdW5kOiB0cmFuc3BhcmVudDsgY29sb3I6ICM1MTUxNTQ7IGZvbnQtc2l6ZTogMTRweDsgfQogICAgLmNsZWFyOmhvdmVyIHsgYmFja2dyb3VuZDogI2Y1ZjVmNzsgY29sb3I6ICMxZDFkMWY7IH0KICAgIC5yZXN1bHQgeyBkaXNwbGF5OiBmbGV4OyBmbGV4LWRpcmVjdGlvbjogY29sdW1uOyBiYWNrZ3JvdW5kOiAjMWQxZDFmOyBjb2xvcjogI2Y1ZjVmNzsgfQogICAgLnJlc3VsdCBoMiB7IG1hcmdpbjogMDsgY29sb3I6ICNkMmQyZDc7IGZvbnQtc2l6ZTogMTZweDsgZm9udC13ZWlnaHQ6IDUwMDsgfQogICAgLmFtb3VudCB7IGRpc3BsYXk6IGZsZXg7IGFsaWduLWl0ZW1zOiBiYXNlbGluZTsgZ2FwOiA4cHg7IG1hcmdpbjogMThweCAwIDI0cHg7IGZvbnQtdmFyaWFudC1udW1lcmljOiB0YWJ1bGFyLW51bXM7IGZsZXgtd3JhcDogd3JhcDsgfQogICAgI3Jlc3VsdC12YWx1ZSB7IG1heC13aWR0aDogMTAwJTsgZm9udC1zaXplOiBjbGFtcCg0OHB4LCA2Ljh2dywgNzhweCk7IGZvbnQtd2VpZ2h0OiA2NTA7IGxldHRlci1zcGFjaW5nOiAtLjA1NWVtOyBsaW5lLWhlaWdodDogMS4xMjsgb3ZlcmZsb3ctd3JhcDogYW55d2hlcmU7IH0KICAgICNyZXN1bHQtdmFsdWUuY29tcGFjdCB7IGZvbnQtc2l6ZTogY2xhbXAoMzJweCwgNHZ3LCA0NnB4KTsgfQogICAgLnllbiB7IGZvbnQtc2l6ZTogMjFweDsgY29sb3I6ICNkMmQyZDc7IH0KICAgIC5yZXN1bHQgZGwgeyBtYXJnaW46IGF1dG8gMCAwOyBwYWRkaW5nLXRvcDogMjJweDsgYm9yZGVyLXRvcDogMXB4IHNvbGlkICM0ODQ4NGE7IH0KICAgIC5yZXN1bHQgZGwgPiBkaXYgeyBkaXNwbGF5OiBmbGV4OyBqdXN0aWZ5LWNvbnRlbnQ6IHNwYWNlLWJldHdlZW47IGFsaWduLWl0ZW1zOiBiYXNlbGluZTsgZ2FwOiAxOHB4OyBwYWRkaW5nOiA4cHggMDsgZm9udC1zaXplOiAxNHB4OyBsaW5lLWhlaWdodDogMS41OyB9CiAgICAucmVzdWx0IGR0IHsgY29sb3I6ICNjN2M3Y2M7IGZsZXgtc2hyaW5rOiAwOyB9CiAgICAucmVzdWx0IGRkIHsgbWFyZ2luOiAwOyB0ZXh0LWFsaWduOiByaWdodDsgZm9udC1zaXplOiAxNnB4OyBmb250LXdlaWdodDogNjAwOyBmb250LXZhcmlhbnQtbnVtZXJpYzogdGFidWxhci1udW1zOyBvdmVyZmxvdy13cmFwOiBhbnl3aGVyZTsgfQogICAgI3Jlc3VsdC1ub3RlIHsgbWFyZ2luOiAyMHB4IDAgMDsgcGFkZGluZzogMTRweCAxNnB4OyBib3JkZXItcmFkaXVzOiAxMnB4OyBiYWNrZ3JvdW5kOiAjMzMzMzM2OyBjb2xvcjogI2Y1ZjVmNzsgZm9udC1zaXplOiAxM3B4OyBsaW5lLWhlaWdodDogMS43NTsgfQogICAgZm9vdGVyIHsgcGFkZGluZy10b3A6IDIycHg7IHRleHQtYWxpZ246IGNlbnRlcjsgY29sb3I6ICM2ZTZlNzM7IGZvbnQtc2l6ZTogMTJweDsgbGluZS1oZWlnaHQ6IDEuODsgfQogICAgbm9zY3JpcHQgcCB7IHBhZGRpbmc6IDE2cHg7IGJvcmRlcjogMXB4IHNvbGlkICNiNDIzMTg7IGJvcmRlci1yYWRpdXM6IDEycHg7IGJhY2tncm91bmQ6ICNmZmY7IGNvbG9yOiAjYjQyMzE4OyB9CiAgICBAbWVkaWEgKG1heC13aWR0aDogNjgwcHgpIHsgbWFpbiB7IHBhZGRpbmc6IDM2cHggMThweCAyNHB4OyB9IGhlYWRlciB7IG1hcmdpbi1ib3R0b206IDI0cHg7IH0gLmNhbGN1bGF0b3IgeyBncmlkLXRlbXBsYXRlLWNvbHVtbnM6IDFmcjsgZ2FwOiAxNnB4OyB9IGZvcm0sIC5yZXN1bHQgeyBwYWRkaW5nOiAyNnB4IDI0cHg7IGJvcmRlci1yYWRpdXM6IDIwcHg7IH0gI3Jlc3VsdC12YWx1ZSB7IGZvbnQtc2l6ZTogNjRweDsgfSAjcmVzdWx0LXZhbHVlLmNvbXBhY3QgeyBmb250LXNpemU6IDM2cHg7IH0gfQogICAgQG1lZGlhIChwcmVmZXJzLXJlZHVjZWQtbW90aW9uOiBuby1wcmVmZXJlbmNlKSB7IGJ1dHRvbiB7IHRyYW5zaXRpb246IGJhY2tncm91bmQtY29sb3IgLjE1cyBlYXNlOyB9IH0KICA8L3N0eWxlPgo8L2hlYWQ+Cjxib2R5PgogIDxtYWluPgogICAgPGhlYWRlcj4KICAgICAgPGgxPuWJsuOCiuWLmOioiOeul+apnzwvaDE+CiAgICAgIDxwPuWQiOioiOmHkemhjeOBqOS6uuaVsOOCkuWFpeOCjOOBpuOAgeOBsuOBqOOCiuWIhuOCkuioiOeul+OAgjwvcD4KICAgIDwvaGVhZGVyPgogICAgPG5vc2NyaXB0PjxwPuOBk+OBruioiOeul+apn+OCkuS9v+OBhuOBq+OBr+OAgeODluODqeOCpuOCtuOBrkphdmFTY3JpcHTjgpLmnInlirnjgavjgZfjgabjgY/jgaDjgZXjgYTjgII8L3A+PC9ub3NjcmlwdD4KICAgIDxkaXYgY2xhc3M9ImNhbGN1bGF0b3IiPgogICAgICA8Zm9ybSBpZD0iY2FsY3VsYXRvci1mb3JtIiBub3ZhbGlkYXRlPgogICAgICAgIDxkaXYgY2xhc3M9ImZpZWxkIj4KICAgICAgICAgIDxsYWJlbCBmb3I9InRvdGFsIj7lkIjoqIjph5HpoY08L2xhYmVsPgogICAgICAgICAgPGRpdiBjbGFzcz0iaW5wdXQtd3JhcCI+CiAgICAgICAgICAgIDxpbnB1dCBpZD0idG90YWwiIHR5cGU9InRleHQiIGlucHV0bW9kZT0ibnVtZXJpYyIgdmFsdWU9IjEwMDAiIHBsYWNlaG9sZGVyPSLkvovvvJoxMDAwIiBhdXRvY29tcGxldGU9Im9mZiIgc3BlbGxjaGVjaz0iZmFsc2UiIGFyaWEtZGVzY3JpYmVkYnk9InRvdGFsLWVycm9yIHJvdW5kaW5nLW5vdGUiPgogICAgICAgICAgICA8c3BhbiBjbGFzcz0idW5pdCIgYXJpYS1oaWRkZW49InRydWUiPuWGhjwvc3Bhbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPHAgaWQ9InRvdGFsLWVycm9yIiBjbGFzcz0iZXJyb3IiIGFyaWEtbGl2ZT0icG9saXRlIj48L3A+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0iZmllbGQiPgogICAgICAgICAgPGxhYmVsIGZvcj0icGVvcGxlIj7kurrmlbA8L2xhYmVsPgogICAgICAgICAgPGRpdiBjbGFzcz0iaW5wdXQtd3JhcCI+CiAgICAgICAgICAgIDxpbnB1dCBpZD0icGVvcGxlIiB0eXBlPSJ0ZXh0IiBpbnB1dG1vZGU9Im51bWVyaWMiIHZhbHVlPSIzIiBwbGFjZWhvbGRlcj0i5L6L77yaMyIgYXV0b2NvbXBsZXRlPSJvZmYiIHNwZWxsY2hlY2s9ImZhbHNlIiBhcmlhLWRlc2NyaWJlZGJ5PSJwZW9wbGUtZXJyb3IiPgogICAgICAgICAgICA8c3BhbiBjbGFzcz0idW5pdCIgYXJpYS1oaWRkZW49InRydWUiPuS6ujwvc3Bhbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPHAgaWQ9InBlb3BsZS1lcnJvciIgY2xhc3M9ImVycm9yIiBhcmlhLWxpdmU9InBvbGl0ZSI+PC9wPgogICAgICAgIDwvZGl2PgogICAgICAgIDxwIGlkPSJyb3VuZGluZy1ub3RlIiBjbGFzcz0iZm9ybS1ub3RlIj4x5YaG5pyq5rqA44Gu56uv5pWw44Gv5YiH44KK5LiK44GS44G+44GZ44CCPC9wPgogICAgICAgIDxidXR0b24gY2xhc3M9ImNhbGN1bGF0ZSIgdHlwZT0ic3VibWl0Ij7oqIjnrpfjgZnjgos8L2J1dHRvbj4KICAgICAgICA8YnV0dG9uIGNsYXNzPSJjbGVhciIgaWQ9ImNsZWFyLWJ1dHRvbiIgdHlwZT0iYnV0dG9uIj7lhaXlipvjgpLjgq/jg6rjgqI8L2J1dHRvbj4KICAgICAgPC9mb3JtPgogICAgICA8c2VjdGlvbiBjbGFzcz0icmVzdWx0IiBhcmlhLWxhYmVsbGVkYnk9InJlc3VsdC10aXRsZSIgYXJpYS1saXZlPSJwb2xpdGUiIGFyaWEtYXRvbWljPSJ0cnVlIj4KICAgICAgICA8aDIgaWQ9InJlc3VsdC10aXRsZSI+MeS6uuOBguOBn+OCijwvaDI+CiAgICAgICAgPGRpdiBjbGFzcz0iYW1vdW50Ij48c3BhbiBpZD0icmVzdWx0LXZhbHVlIj7igJQ8L3NwYW4+PHNwYW4gY2xhc3M9InllbiI+5YaGPC9zcGFuPjwvZGl2PgogICAgICAgIDxkbD4KICAgICAgICAgIDxkaXY+PGR0PuWQiOioiOmHkemhjTwvZHQ+PGRkIGlkPSJyZXN1bHQtdG90YWwiPuKAlDwvZGQ+PC9kaXY+CiAgICAgICAgICA8ZGl2PjxkdD7kurrmlbA8L2R0PjxkZCBpZD0icmVzdWx0LXBlb3BsZSI+4oCUPC9kZD48L2Rpdj4KICAgICAgICAgIDxkaXY+PGR0PumbhuOBvuOCi+WQiOioiDwvZHQ+PGRkIGlkPSJyZXN1bHQtY29sbGVjdGVkIj7igJQ8L2RkPjwvZGl2PgogICAgICAgIDwvZGw+CiAgICAgICAgPHAgaWQ9InJlc3VsdC1ub3RlIj7ph5HpoY3jgajkurrmlbDjgpLlhaXlipvjgZfjgabjgY/jgaDjgZXjgYTjgII8L3A+CiAgICAgIDwvc2VjdGlvbj4KICAgIDwvZGl2PgogICAgPGZvb3Rlcj7jgZPjga7jg5bjg6njgqbjgrblhoXjgafoqIjnrpfjgZfjgb7jgZnjgILpgJrkv6Hjg7vkv53lrZjjga/ooYzjgYTjgb7jgZvjgpPjgII8L2Zvb3Rlcj4KICA8L21haW4+CiAgPHNjcmlwdD4KICAgICd1c2Ugc3RyaWN0JzsKICAgIGNvbnN0IGZvcm0gPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnY2FsY3VsYXRvci1mb3JtJyk7CiAgICBjb25zdCB0b3RhbElucHV0ID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3RvdGFsJyk7CiAgICBjb25zdCBwZW9wbGVJbnB1dCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdwZW9wbGUnKTsKICAgIGNvbnN0IG51bWJlckZvcm1hdCA9IG5ldyBJbnRsLk51bWJlckZvcm1hdCgnamEtSlAnKTsKCiAgICBmdW5jdGlvbiByZWFkSW50ZWdlcihyYXcsIGxhYmVsLCBtaW5pbXVtLCBtYXhpbXVtLCB1bml0KSB7CiAgICAgIGNvbnN0IHRleHQgPSByYXcubm9ybWFsaXplKCdORktDJykudHJpbSgpOwogICAgICBpZiAodGV4dCA9PT0gJycpIHJldHVybiB7IGVycm9yOiBsYWJlbCArICfjgpLlhaXlipvjgZfjgabjgY/jgaDjgZXjgYTjgIInIH07CiAgICAgIGlmICghL14oPzpcZCt8XGR7MSwzfSg/OixcZHszfSkrKSQvLnRlc3QodGV4dCkpIHsKICAgICAgICByZXR1cm4geyBlcnJvcjogbGFiZWwgKyAn44GvJyArIG1pbmltdW0gKyAn5Lul5LiK44Gu5pW05pWw44Gn5YWl5Yqb44GX44Gm44GP44Gg44GV44GE44CCJyB9OwogICAgICB9CiAgICAgIGNvbnN0IHZhbHVlID0gTnVtYmVyKHRleHQucmVwbGFjZUFsbCgnLCcsICcnKSk7CiAgICAgIGlmICh2YWx1ZSA8IG1pbmltdW0pIHJldHVybiB7IGVycm9yOiBsYWJlbCArICfjga8nICsgbWluaW11bSArIHVuaXQgKyAn5Lul5LiK44Gn5YWl5Yqb44GX44Gm44GP44Gg44GV44GE44CCJyB9OwogICAgICBpZiAoIU51bWJlci5pc1NhZmVJbnRlZ2VyKHZhbHVlKSB8fCB2YWx1ZSA+IG1heGltdW0pIHsKICAgICAgICByZXR1cm4geyBlcnJvcjogbGFiZWwgKyAn44GvJyArIG51bWJlckZvcm1hdC5mb3JtYXQobWF4aW11bSkgKyB1bml0ICsgJ+S7peS4i+OBp+WFpeWKm+OBl+OBpuOBj+OBoOOBleOBhOOAgicgfTsKICAgICAgfQogICAgICByZXR1cm4geyB2YWx1ZSwgZXJyb3I6ICcnIH07CiAgICB9CgogICAgZnVuY3Rpb24gc2V0RXJyb3IoaW5wdXQsIG1lc3NhZ2UpIHsKICAgICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoaW5wdXQuaWQgKyAnLWVycm9yJykudGV4dENvbnRlbnQgPSBtZXNzYWdlOwogICAgICBpbnB1dC5zZXRBdHRyaWJ1dGUoJ2FyaWEtaW52YWxpZCcsIG1lc3NhZ2UgPyAndHJ1ZScgOiAnZmFsc2UnKTsKICAgIH0KCiAgICBmdW5jdGlvbiBjbGVhclJlc3VsdChtZXNzYWdlKSB7CiAgICAgIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdyZXN1bHQtdmFsdWUnKS50ZXh0Q29udGVudCA9ICfigJQnOwogICAgICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgncmVzdWx0LXZhbHVlJykuY2xhc3NMaXN0LnJlbW92ZSgnY29tcGFjdCcpOwogICAgICBmb3IgKGNvbnN0IGlkIG9mIFsncmVzdWx0LXRvdGFsJywgJ3Jlc3VsdC1wZW9wbGUnLCAncmVzdWx0LWNvbGxlY3RlZCddKSB7CiAgICAgICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoaWQpLnRleHRDb250ZW50ID0gJ+KAlCc7CiAgICAgIH0KICAgICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3Jlc3VsdC1ub3RlJykudGV4dENvbnRlbnQgPSBtZXNzYWdlOwogICAgfQoKICAgIGZ1bmN0aW9uIGNhbGN1bGF0ZShmb2N1c0Vycm9yKSB7CiAgICAgIGNvbnN0IHRvdGFsID0gcmVhZEludGVnZXIodG90YWxJbnB1dC52YWx1ZSwgJ+WQiOioiOmHkemhjScsIDAsIDk5OTk5OTk5OTk5OSwgJ+WGhicpOwogICAgICBjb25zdCBwZW9wbGUgPSByZWFkSW50ZWdlcihwZW9wbGVJbnB1dC52YWx1ZSwgJ+S6uuaVsCcsIDEsIDk5OTk5LCAn5Lq6Jyk7CiAgICAgIHNldEVycm9yKHRvdGFsSW5wdXQsIHRvdGFsLmVycm9yKTsKICAgICAgc2V0RXJyb3IocGVvcGxlSW5wdXQsIHBlb3BsZS5lcnJvcik7CiAgICAgIGlmICh0b3RhbC5lcnJvciB8fCBwZW9wbGUuZXJyb3IpIHsKICAgICAgICBjbGVhclJlc3VsdCgn5YWl5Yqb5YaF5a6544KS56K66KqN44GX44Gm44GP44Gg44GV44GE44CCJyk7CiAgICAgICAgaWYgKGZvY3VzRXJyb3IpICh0b3RhbC5lcnJvciA/IHRvdGFsSW5wdXQgOiBwZW9wbGVJbnB1dCkuZm9jdXMoKTsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgICAgY29uc3QgZWFjaCA9IE1hdGguY2VpbCh0b3RhbC52YWx1ZSAvIHBlb3BsZS52YWx1ZSk7CiAgICAgIGNvbnN0IGNvbGxlY3RlZCA9IGVhY2ggKiBwZW9wbGUudmFsdWU7CiAgICAgIGNvbnN0IGV4dHJhID0gY29sbGVjdGVkIC0gdG90YWwudmFsdWU7CiAgICAgIGNvbnN0IHJlc3VsdFZhbHVlID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3Jlc3VsdC12YWx1ZScpOwogICAgICByZXN1bHRWYWx1ZS50ZXh0Q29udGVudCA9IG51bWJlckZvcm1hdC5mb3JtYXQoZWFjaCk7CiAgICAgIHJlc3VsdFZhbHVlLmNsYXNzTGlzdC50b2dnbGUoJ2NvbXBhY3QnLCByZXN1bHRWYWx1ZS50ZXh0Q29udGVudC5sZW5ndGggPiA3KTsKICAgICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3Jlc3VsdC10b3RhbCcpLnRleHRDb250ZW50ID0gbnVtYmVyRm9ybWF0LmZvcm1hdCh0b3RhbC52YWx1ZSkgKyAn5YaGJzsKICAgICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3Jlc3VsdC1wZW9wbGUnKS50ZXh0Q29udGVudCA9IG51bWJlckZvcm1hdC5mb3JtYXQocGVvcGxlLnZhbHVlKSArICfkuronOwogICAgICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgncmVzdWx0LWNvbGxlY3RlZCcpLnRleHRDb250ZW50ID0gbnVtYmVyRm9ybWF0LmZvcm1hdChjb2xsZWN0ZWQpICsgJ+WGhic7CiAgICAgIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdyZXN1bHQtbm90ZScpLnRleHRDb250ZW50ID0gZXh0cmEgPT09IDAKICAgICAgICA/ICfnq6/mlbDjgarjgZfjgILlhajlk6HlkIzjgZjph5HpoY3jgaflibLjgorliIfjgozjgb7jgZnjgIInCiAgICAgICAgOiAn5YWo5ZOh44GM44GT44Gu6YeR6aGN44KS5omV44GG44Go44CB5YiH44KK5LiK44GS5YiG44Go44GX44GmJyArIG51bWJlckZvcm1hdC5mb3JtYXQoZXh0cmEpICsgJ+WGhuWkmuOBj+mbhuOBvuOCiuOBvuOBmeOAgic7CiAgICB9CgogICAgZm9ybS5hZGRFdmVudExpc3RlbmVyKCdzdWJtaXQnLCBmdW5jdGlvbiAoZXZlbnQpIHsKICAgICAgZXZlbnQucHJldmVudERlZmF1bHQoKTsKICAgICAgY2FsY3VsYXRlKHRydWUpOwogICAgfSk7CiAgICBmb3IgKGNvbnN0IGlucHV0IG9mIFt0b3RhbElucHV0LCBwZW9wbGVJbnB1dF0pIHsKICAgICAgaW5wdXQuYWRkRXZlbnRMaXN0ZW5lcignaW5wdXQnLCBmdW5jdGlvbiAoKSB7CiAgICAgICAgc2V0RXJyb3IoaW5wdXQsICcnKTsKICAgICAgICBjbGVhclJlc3VsdCgn44CM6KiI566X44GZ44KL44CN44KS5oq844GZ44Go57WQ5p6c44GM6KGo56S644GV44KM44G+44GZ44CCJyk7CiAgICAgIH0pOwogICAgfQogICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2NsZWFyLWJ1dHRvbicpLmFkZEV2ZW50TGlzdGVuZXIoJ2NsaWNrJywgZnVuY3Rpb24gKCkgewogICAgICB0b3RhbElucHV0LnZhbHVlID0gJyc7CiAgICAgIHBlb3BsZUlucHV0LnZhbHVlID0gJyc7CiAgICAgIHNldEVycm9yKHRvdGFsSW5wdXQsICcnKTsKICAgICAgc2V0RXJyb3IocGVvcGxlSW5wdXQsICcnKTsKICAgICAgY2xlYXJSZXN1bHQoJ+mHkemhjeOBqOS6uuaVsOOCkuWFpeWKm+OBl+OBpuOBj+OBoOOBleOBhOOAgicpOwogICAgICB0b3RhbElucHV0LmZvY3VzKCk7CiAgICB9KTsKICAgIGNhbGN1bGF0ZShmYWxzZSk7CiAgPC9zY3JpcHQ+CjwvYm9keT4KPC9odG1sPgo=">動く完成例をダウンロード</a>
+<a class="practice-download" id="warikan-download" download="割り勘計算機.html" href="data:text/html;charset=utf-8;base64,PCFkb2N0eXBlIGh0bWw+CjxodG1sIGxhbmc9ImphIj4KPGhlYWQ+CiAgPG1ldGEgY2hhcnNldD0idXRmLTgiPgogIDxtZXRhIG5hbWU9InZpZXdwb3J0IiBjb250ZW50PSJ3aWR0aD1kZXZpY2Utd2lkdGgsIGluaXRpYWwtc2NhbGU9MSI+CiAgPG1ldGEgaHR0cC1lcXVpdj0iQ29udGVudC1TZWN1cml0eS1Qb2xpY3kiIGNvbnRlbnQ9ImRlZmF1bHQtc3JjICdub25lJzsgc2NyaXB0LXNyYyAndW5zYWZlLWlubGluZSc7IHN0eWxlLXNyYyAndW5zYWZlLWlubGluZSc7IGJhc2UtdXJpICdub25lJzsgZm9ybS1hY3Rpb24gJ25vbmUnIj4KICA8bWV0YSBuYW1lPSJjb2xvci1zY2hlbWUiIGNvbnRlbnQ9ImxpZ2h0Ij4KICA8dGl0bGU+5Ymy44KK5YuY6KiI566X5qmfPC90aXRsZT4KICA8c3R5bGU+CiAgICAqIHsgYm94LXNpemluZzogYm9yZGVyLWJveDsgfQogICAgYm9keSB7IG1hcmdpbjogMDsgbWluLWhlaWdodDogMTAwdmg7IGJhY2tncm91bmQ6ICNmNWY1Zjc7IGNvbG9yOiAjMWQxZDFmOyBmb250LWZhbWlseTogLWFwcGxlLXN5c3RlbSwgQmxpbmtNYWNTeXN0ZW1Gb250LCAiU2Vnb2UgVUkiLCAiSGlyYWdpbm8gS2FrdSBHb3RoaWMgUHJvTiIsICJZdSBHb3RoaWMiLCBNZWlyeW8sIHNhbnMtc2VyaWY7IC13ZWJraXQtZm9udC1zbW9vdGhpbmc6IGFudGlhbGlhc2VkOyB9CiAgICBtYWluIHsgd2lkdGg6IG1pbig5NjBweCwgMTAwJSk7IG1hcmdpbjogMCBhdXRvOyBwYWRkaW5nOiA2NHB4IDI0cHggMzJweDsgfQogICAgaGVhZGVyIHsgbWFyZ2luLWJvdHRvbTogMzJweDsgfQogICAgaDEgeyBtYXJnaW46IDAgMCAxMnB4OyBmb250LXNpemU6IGNsYW1wKDM0cHgsIDV2dywgNTJweCk7IGxpbmUtaGVpZ2h0OiAxLjI7IGxldHRlci1zcGFjaW5nOiAtLjA1NWVtOyBmb250LXdlaWdodDogNzUwOyB9CiAgICBoZWFkZXIgcCB7IG1hcmdpbjogMDsgY29sb3I6ICM1MTUxNTQ7IGZvbnQtc2l6ZTogMTZweDsgbGluZS1oZWlnaHQ6IDEuODsgfQogICAgLmNhbGN1bGF0b3IgeyBkaXNwbGF5OiBncmlkOyBncmlkLXRlbXBsYXRlLWNvbHVtbnM6IDFmciAxZnI7IGdhcDogMjBweDsgYWxpZ24taXRlbXM6IHN0cmV0Y2g7IH0KICAgIGZvcm0sIC5yZXN1bHQgeyBtaW4td2lkdGg6IDA7IGJvcmRlci1yYWRpdXM6IDI0cHg7IHBhZGRpbmc6IDMycHg7IH0KICAgIGZvcm0geyBiYWNrZ3JvdW5kOiAjZmZmOyBib3JkZXI6IDFweCBzb2xpZCAjZTNlM2U4OyB9CiAgICAuZmllbGQgKyAuZmllbGQgeyBtYXJnaW4tdG9wOiAyMHB4OyB9CiAgICBsYWJlbCB7IGRpc3BsYXk6IGJsb2NrOyBtYXJnaW4tYm90dG9tOiAxMHB4OyBmb250LXNpemU6IDE1cHg7IGZvbnQtd2VpZ2h0OiA2NTA7IH0KICAgIC5pbnB1dC13cmFwIHsgcG9zaXRpb246IHJlbGF0aXZlOyB9CiAgICBpbnB1dCB7IHdpZHRoOiAxMDAlOyBoZWlnaHQ6IDY4cHg7IGJvcmRlcjogMXB4IHNvbGlkICM4Njg2OGI7IGJvcmRlci1yYWRpdXM6IDEycHg7IGJhY2tncm91bmQ6ICNmZmY7IGNvbG9yOiAjMWQxZDFmOyBwYWRkaW5nOiAxMnB4IDUycHggMTJweCAxNnB4OyBmb250OiBpbmhlcml0OyBmb250LXNpemU6IDI4cHg7IGZvbnQtd2VpZ2h0OiA2MDA7IGZvbnQtdmFyaWFudC1udW1lcmljOiB0YWJ1bGFyLW51bXM7IH0KICAgIGlucHV0OjpwbGFjZWhvbGRlciB7IGNvbG9yOiAjODY4NjhiOyBmb250LXdlaWdodDogNDAwOyBmb250LXNpemU6IDIwcHg7IH0KICAgIC51bml0IHsgcG9zaXRpb246IGFic29sdXRlOyByaWdodDogMThweDsgdG9wOiA1MCU7IHRyYW5zZm9ybTogdHJhbnNsYXRlWSgtNTAlKTsgY29sb3I6ICM1MTUxNTQ7IGZvbnQtc2l6ZTogMTdweDsgcG9pbnRlci1ldmVudHM6IG5vbmU7IH0KICAgIGlucHV0OmZvY3VzLXZpc2libGUsIGJ1dHRvbjpmb2N1cy12aXNpYmxlIHsgb3V0bGluZTogM3B4IHNvbGlkICMwMDcxZTM7IG91dGxpbmUtb2Zmc2V0OiA0cHg7IH0KICAgIGlucHV0W2FyaWEtaW52YWxpZD0idHJ1ZSJdIHsgYm9yZGVyOiAycHggc29saWQgI2I0MjMxODsgfQogICAgLmVycm9yIHsgbWFyZ2luOiA4cHggMCAwOyBjb2xvcjogI2I0MjMxODsgZm9udC1zaXplOiAxM3B4OyBsaW5lLWhlaWdodDogMS42OyB9CiAgICAuZXJyb3I6ZW1wdHkgeyBkaXNwbGF5OiBub25lOyB9CiAgICAuZm9ybS1ub3RlIHsgbWFyZ2luOiAxNnB4IDAgMjJweDsgY29sb3I6ICM2ZTZlNzM7IGZvbnQtc2l6ZTogMTNweDsgbGluZS1oZWlnaHQ6IDEuNzsgfQogICAgYnV0dG9uIHsgZm9udDogaW5oZXJpdDsgY3Vyc29yOiBwb2ludGVyOyB0b3VjaC1hY3Rpb246IG1hbmlwdWxhdGlvbjsgfQogICAgLmNhbGN1bGF0ZSB7IGRpc3BsYXk6IGJsb2NrOyB3aWR0aDogMTAwJTsgYm9yZGVyOiAwOyBib3JkZXItcmFkaXVzOiAxMnB4OyBwYWRkaW5nOiAxNnB4IDIwcHg7IGJhY2tncm91bmQ6ICMwMDY2Y2M7IGNvbG9yOiAjZmZmOyBmb250LXNpemU6IDE3cHg7IGZvbnQtd2VpZ2h0OiA2NTA7IH0KICAgIC5jYWxjdWxhdGU6aG92ZXIgeyBiYWNrZ3JvdW5kOiAjMDA1NWFhOyB9CiAgICAuY2FsY3VsYXRlOmFjdGl2ZSB7IGJhY2tncm91bmQ6ICMwMDRhOTU7IH0KICAgIC5jbGVhciB7IGRpc3BsYXk6IGJsb2NrOyBtYXJnaW46IDEycHggYXV0byAwOyBtaW4taGVpZ2h0OiA0NHB4OyBwYWRkaW5nOiAxMHB4IDE2cHg7IGJvcmRlcjogMDsgYm9yZGVyLXJhZGl1czogOHB4OyBiYWNrZ3JvdW5kOiB0cmFuc3BhcmVudDsgY29sb3I6ICM1MTUxNTQ7IGZvbnQtc2l6ZTogMTRweDsgfQogICAgLmNsZWFyOmhvdmVyIHsgYmFja2dyb3VuZDogI2Y1ZjVmNzsgY29sb3I6ICMxZDFkMWY7IH0KICAgIC5yZXN1bHQgeyBkaXNwbGF5OiBmbGV4OyBmbGV4LWRpcmVjdGlvbjogY29sdW1uOyBiYWNrZ3JvdW5kOiAjMWQxZDFmOyBjb2xvcjogI2Y1ZjVmNzsgfQogICAgLnJlc3VsdCBoMiB7IG1hcmdpbjogMDsgY29sb3I6ICNkMmQyZDc7IGZvbnQtc2l6ZTogMTZweDsgZm9udC13ZWlnaHQ6IDUwMDsgfQogICAgLmFtb3VudCB7IGRpc3BsYXk6IGZsZXg7IGFsaWduLWl0ZW1zOiBiYXNlbGluZTsgZ2FwOiA4cHg7IG1hcmdpbjogMThweCAwIDI0cHg7IGZvbnQtdmFyaWFudC1udW1lcmljOiB0YWJ1bGFyLW51bXM7IGZsZXgtd3JhcDogd3JhcDsgfQogICAgI3Jlc3VsdC12YWx1ZSB7IG1heC13aWR0aDogMTAwJTsgZm9udC1zaXplOiBjbGFtcCg0OHB4LCA2Ljh2dywgNzhweCk7IGZvbnQtd2VpZ2h0OiA2NTA7IGxldHRlci1zcGFjaW5nOiAtLjA1NWVtOyBsaW5lLWhlaWdodDogMS4xMjsgb3ZlcmZsb3ctd3JhcDogYW55d2hlcmU7IH0KICAgICNyZXN1bHQtdmFsdWUuY29tcGFjdCB7IGZvbnQtc2l6ZTogY2xhbXAoMzJweCwgNHZ3LCA0NnB4KTsgfQogICAgLnllbiB7IGZvbnQtc2l6ZTogMjFweDsgY29sb3I6ICNkMmQyZDc7IH0KICAgIC5yZXN1bHQgZGwgeyBtYXJnaW46IGF1dG8gMCAwOyBwYWRkaW5nLXRvcDogMjJweDsgYm9yZGVyLXRvcDogMXB4IHNvbGlkICM0ODQ4NGE7IH0KICAgIC5yZXN1bHQgZGwgPiBkaXYgeyBkaXNwbGF5OiBmbGV4OyBqdXN0aWZ5LWNvbnRlbnQ6IHNwYWNlLWJldHdlZW47IGFsaWduLWl0ZW1zOiBiYXNlbGluZTsgZ2FwOiAxOHB4OyBwYWRkaW5nOiA4cHggMDsgZm9udC1zaXplOiAxNHB4OyBsaW5lLWhlaWdodDogMS41OyB9CiAgICAucmVzdWx0IGR0IHsgY29sb3I6ICNjN2M3Y2M7IGZsZXgtc2hyaW5rOiAwOyB9CiAgICAucmVzdWx0IGRkIHsgbWFyZ2luOiAwOyB0ZXh0LWFsaWduOiByaWdodDsgZm9udC1zaXplOiAxNnB4OyBmb250LXdlaWdodDogNjAwOyBmb250LXZhcmlhbnQtbnVtZXJpYzogdGFidWxhci1udW1zOyBvdmVyZmxvdy13cmFwOiBhbnl3aGVyZTsgfQogICAgI3Jlc3VsdC1ub3RlIHsgbWFyZ2luOiAyMHB4IDAgMDsgcGFkZGluZzogMTRweCAxNnB4OyBib3JkZXItcmFkaXVzOiAxMnB4OyBiYWNrZ3JvdW5kOiAjMzMzMzM2OyBjb2xvcjogI2Y1ZjVmNzsgZm9udC1zaXplOiAxM3B4OyBsaW5lLWhlaWdodDogMS43NTsgfQogICAgZm9vdGVyIHsgcGFkZGluZy10b3A6IDIycHg7IHRleHQtYWxpZ246IGNlbnRlcjsgY29sb3I6ICM2ZTZlNzM7IGZvbnQtc2l6ZTogMTJweDsgbGluZS1oZWlnaHQ6IDEuODsgfQogICAgbm9zY3JpcHQgcCB7IHBhZGRpbmc6IDE2cHg7IGJvcmRlcjogMXB4IHNvbGlkICNiNDIzMTg7IGJvcmRlci1yYWRpdXM6IDEycHg7IGJhY2tncm91bmQ6ICNmZmY7IGNvbG9yOiAjYjQyMzE4OyB9CiAgICBAbWVkaWEgKG1heC13aWR0aDogNjgwcHgpIHsgbWFpbiB7IHBhZGRpbmc6IDM2cHggMThweCAyNHB4OyB9IGhlYWRlciB7IG1hcmdpbi1ib3R0b206IDI0cHg7IH0gLmNhbGN1bGF0b3IgeyBncmlkLXRlbXBsYXRlLWNvbHVtbnM6IDFmcjsgZ2FwOiAxNnB4OyB9IGZvcm0sIC5yZXN1bHQgeyBwYWRkaW5nOiAyNnB4IDI0cHg7IGJvcmRlci1yYWRpdXM6IDIwcHg7IH0gI3Jlc3VsdC12YWx1ZSB7IGZvbnQtc2l6ZTogNjRweDsgfSAjcmVzdWx0LXZhbHVlLmNvbXBhY3QgeyBmb250LXNpemU6IDM2cHg7IH0gfQogICAgQG1lZGlhIChwcmVmZXJzLXJlZHVjZWQtbW90aW9uOiBuby1wcmVmZXJlbmNlKSB7IGJ1dHRvbiB7IHRyYW5zaXRpb246IGJhY2tncm91bmQtY29sb3IgLjE1cyBlYXNlOyB9IH0KICA8L3N0eWxlPgo8L2hlYWQ+Cjxib2R5PgogIDxtYWluPgogICAgPGhlYWRlcj4KICAgICAgPGgxPuWJsuOCiuWLmOioiOeul+apnzwvaDE+CiAgICAgIDxwPuWQiOioiOmHkemhjeOBqOS6uuaVsOOCkuWFpeOCjOOBpuOAgeOBsuOBqOOCiuWIhuOCkuioiOeul+OAgjwvcD4KICAgIDwvaGVhZGVyPgogICAgPG5vc2NyaXB0PjxwPuOBk+OBruioiOeul+apn+OCkuS9v+OBhuOBq+OBr+OAgeODluODqeOCpuOCtuOBrkphdmFTY3JpcHTjgpLmnInlirnjgavjgZfjgabjgY/jgaDjgZXjgYTjgII8L3A+PC9ub3NjcmlwdD4KICAgIDxkaXYgY2xhc3M9ImNhbGN1bGF0b3IiPgogICAgICA8Zm9ybSBpZD0iY2FsY3VsYXRvci1mb3JtIiBub3ZhbGlkYXRlPgogICAgICAgIDxkaXYgY2xhc3M9ImZpZWxkIj4KICAgICAgICAgIDxsYWJlbCBmb3I9InRvdGFsIj7lkIjoqIjph5HpoY08L2xhYmVsPgogICAgICAgICAgPGRpdiBjbGFzcz0iaW5wdXQtd3JhcCI+CiAgICAgICAgICAgIDxpbnB1dCBpZD0idG90YWwiIHR5cGU9InRleHQiIGlucHV0bW9kZT0ibnVtZXJpYyIgdmFsdWU9IjEwMDAiIHBsYWNlaG9sZGVyPSLkvovvvJoxMDAwIiBhdXRvY29tcGxldGU9Im9mZiIgc3BlbGxjaGVjaz0iZmFsc2UiIGFyaWEtZGVzY3JpYmVkYnk9InRvdGFsLWVycm9yIHJvdW5kaW5nLW5vdGUiPgogICAgICAgICAgICA8c3BhbiBjbGFzcz0idW5pdCIgYXJpYS1oaWRkZW49InRydWUiPuWGhjwvc3Bhbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPHAgaWQ9InRvdGFsLWVycm9yIiBjbGFzcz0iZXJyb3IiIGFyaWEtbGl2ZT0icG9saXRlIj48L3A+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0iZmllbGQiPgogICAgICAgICAgPGxhYmVsIGZvcj0icGVvcGxlIj7kurrmlbA8L2xhYmVsPgogICAgICAgICAgPGRpdiBjbGFzcz0iaW5wdXQtd3JhcCI+CiAgICAgICAgICAgIDxpbnB1dCBpZD0icGVvcGxlIiB0eXBlPSJ0ZXh0IiBpbnB1dG1vZGU9Im51bWVyaWMiIHZhbHVlPSIzIiBwbGFjZWhvbGRlcj0i5L6L77yaMyIgYXV0b2NvbXBsZXRlPSJvZmYiIHNwZWxsY2hlY2s9ImZhbHNlIiBhcmlhLWRlc2NyaWJlZGJ5PSJwZW9wbGUtZXJyb3IiPgogICAgICAgICAgICA8c3BhbiBjbGFzcz0idW5pdCIgYXJpYS1oaWRkZW49InRydWUiPuS6ujwvc3Bhbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPHAgaWQ9InBlb3BsZS1lcnJvciIgY2xhc3M9ImVycm9yIiBhcmlhLWxpdmU9InBvbGl0ZSI+PC9wPgogICAgICAgIDwvZGl2PgogICAgICAgIDxwIGlkPSJyb3VuZGluZy1ub3RlIiBjbGFzcz0iZm9ybS1ub3RlIj4x5YaG5pyq5rqA44Gu56uv5pWw44Gv5YiH44KK5LiK44GS44G+44GZ44CCPC9wPgogICAgICAgIDxidXR0b24gY2xhc3M9ImNhbGN1bGF0ZSIgdHlwZT0ic3VibWl0Ij7oqIjnrpfjgZnjgos8L2J1dHRvbj4KICAgICAgICA8YnV0dG9uIGNsYXNzPSJjbGVhciIgaWQ9ImNsZWFyLWJ1dHRvbiIgdHlwZT0iYnV0dG9uIj7lhaXlipvjgpLjgq/jg6rjgqI8L2J1dHRvbj4KICAgICAgPC9mb3JtPgogICAgICA8c2VjdGlvbiBjbGFzcz0icmVzdWx0IiBhcmlhLWxhYmVsbGVkYnk9InJlc3VsdC10aXRsZSIgYXJpYS1saXZlPSJwb2xpdGUiIGFyaWEtYXRvbWljPSJ0cnVlIj4KICAgICAgICA8aDIgaWQ9InJlc3VsdC10aXRsZSI+MeS6uuOBguOBn+OCijwvaDI+CiAgICAgICAgPGRpdiBjbGFzcz0iYW1vdW50Ij48c3BhbiBpZD0icmVzdWx0LXZhbHVlIj7igJQ8L3NwYW4+PHNwYW4gY2xhc3M9InllbiI+5YaGPC9zcGFuPjwvZGl2PgogICAgICAgIDxkbD4KICAgICAgICAgIDxkaXY+PGR0PuWQiOioiOmHkemhjTwvZHQ+PGRkIGlkPSJyZXN1bHQtdG90YWwiPuKAlDwvZGQ+PC9kaXY+CiAgICAgICAgICA8ZGl2PjxkdD7kurrmlbA8L2R0PjxkZCBpZD0icmVzdWx0LXBlb3BsZSI+4oCUPC9kZD48L2Rpdj4KICAgICAgICAgIDxkaXY+PGR0PumbhuOBvuOCi+WQiOioiDwvZHQ+PGRkIGlkPSJyZXN1bHQtY29sbGVjdGVkIj7igJQ8L2RkPjwvZGl2PgogICAgICAgIDwvZGw+CiAgICAgICAgPHAgaWQ9InJlc3VsdC1ub3RlIj7ph5HpoY3jgajkurrmlbDjgpLlhaXlipvjgZfjgabjgY/jgaDjgZXjgYTjgII8L3A+CiAgICAgIDwvc2VjdGlvbj4KICAgIDwvZGl2PgogICAgPGZvb3Rlcj7jgZPjga7jg5bjg6njgqbjgrblhoXjgafoqIjnrpfjgZfjgb7jgZnjgILpgJrkv6Hjg7vkv53lrZjjga/ooYzjgYTjgb7jgZvjgpPjgII8L2Zvb3Rlcj4KICA8L21haW4+CiAgPHNjcmlwdD4KICAgICd1c2Ugc3RyaWN0JzsKICAgIGNvbnN0IGZvcm0gPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnY2FsY3VsYXRvci1mb3JtJyk7CiAgICBjb25zdCB0b3RhbElucHV0ID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3RvdGFsJyk7CiAgICBjb25zdCBwZW9wbGVJbnB1dCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdwZW9wbGUnKTsKICAgIGNvbnN0IG51bWJlckZvcm1hdCA9IG5ldyBJbnRsLk51bWJlckZvcm1hdCgnamEtSlAnKTsKCiAgICBmdW5jdGlvbiByZWFkSW50ZWdlcihyYXcsIGxhYmVsLCBtaW5pbXVtLCBtYXhpbXVtLCB1bml0KSB7CiAgICAgIC8vIOiEmuazqOOChOS4iuS7mOOBjeOBruaVsOWtl+OCkumHkemhjeOChOS6uuaVsOOBq+WQq+OCgeOBquOBhOOCiOOBhuOAgeWFqOinkuOBruaVsOWtl+OBqOOCq+ODs+ODnuOBoOOBkeOCkuWkieaPm+OBmeOCi+OAggogICAgICBjb25zdCB0ZXh0ID0gcmF3LnRyaW0oKS5yZXBsYWNlKC9b77yQLe+8me+8jF0rL2csIHBhcnQgPT4gcGFydC5ub3JtYWxpemUoJ05GS0MnKSk7CiAgICAgIGlmICh0ZXh0ID09PSAnJykgcmV0dXJuIHsgZXJyb3I6IGxhYmVsICsgJ+OCkuWFpeWKm+OBl+OBpuOBj+OBoOOBleOBhOOAgicgfTsKICAgICAgaWYgKCEvXig/OlxkK3xcZHsxLDN9KD86LFxkezN9KSspJC8udGVzdCh0ZXh0KSkgewogICAgICAgIHJldHVybiB7IGVycm9yOiBsYWJlbCArICfjga8nICsgbWluaW11bSArICfku6XkuIrjga7mlbTmlbDjgaflhaXlipvjgZfjgabjgY/jgaDjgZXjgYTjgIInIH07CiAgICAgIH0KICAgICAgY29uc3QgdmFsdWUgPSBOdW1iZXIodGV4dC5yZXBsYWNlQWxsKCcsJywgJycpKTsKICAgICAgaWYgKHZhbHVlIDwgbWluaW11bSkgcmV0dXJuIHsgZXJyb3I6IGxhYmVsICsgJ+OBrycgKyBtaW5pbXVtICsgdW5pdCArICfku6XkuIrjgaflhaXlipvjgZfjgabjgY/jgaDjgZXjgYTjgIInIH07CiAgICAgIGlmICghTnVtYmVyLmlzU2FmZUludGVnZXIodmFsdWUpIHx8IHZhbHVlID4gbWF4aW11bSkgewogICAgICAgIHJldHVybiB7IGVycm9yOiBsYWJlbCArICfjga8nICsgbnVtYmVyRm9ybWF0LmZvcm1hdChtYXhpbXVtKSArIHVuaXQgKyAn5Lul5LiL44Gn5YWl5Yqb44GX44Gm44GP44Gg44GV44GE44CCJyB9OwogICAgICB9CiAgICAgIHJldHVybiB7IHZhbHVlLCBlcnJvcjogJycgfTsKICAgIH0KCiAgICBmdW5jdGlvbiBzZXRFcnJvcihpbnB1dCwgbWVzc2FnZSkgewogICAgICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZChpbnB1dC5pZCArICctZXJyb3InKS50ZXh0Q29udGVudCA9IG1lc3NhZ2U7CiAgICAgIGlucHV0LnNldEF0dHJpYnV0ZSgnYXJpYS1pbnZhbGlkJywgbWVzc2FnZSA/ICd0cnVlJyA6ICdmYWxzZScpOwogICAgfQoKICAgIGZ1bmN0aW9uIGNsZWFyUmVzdWx0KG1lc3NhZ2UpIHsKICAgICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3Jlc3VsdC12YWx1ZScpLnRleHRDb250ZW50ID0gJ+KAlCc7CiAgICAgIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdyZXN1bHQtdmFsdWUnKS5jbGFzc0xpc3QucmVtb3ZlKCdjb21wYWN0Jyk7CiAgICAgIGZvciAoY29uc3QgaWQgb2YgWydyZXN1bHQtdG90YWwnLCAncmVzdWx0LXBlb3BsZScsICdyZXN1bHQtY29sbGVjdGVkJ10pIHsKICAgICAgICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZChpZCkudGV4dENvbnRlbnQgPSAn4oCUJzsKICAgICAgfQogICAgICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgncmVzdWx0LW5vdGUnKS50ZXh0Q29udGVudCA9IG1lc3NhZ2U7CiAgICB9CgogICAgZnVuY3Rpb24gY2FsY3VsYXRlKGZvY3VzRXJyb3IpIHsKICAgICAgY29uc3QgdG90YWwgPSByZWFkSW50ZWdlcih0b3RhbElucHV0LnZhbHVlLCAn5ZCI6KiI6YeR6aGNJywgMCwgOTk5OTk5OTk5OTk5LCAn5YaGJyk7CiAgICAgIGNvbnN0IHBlb3BsZSA9IHJlYWRJbnRlZ2VyKHBlb3BsZUlucHV0LnZhbHVlLCAn5Lq65pWwJywgMSwgOTk5OTksICfkuronKTsKICAgICAgc2V0RXJyb3IodG90YWxJbnB1dCwgdG90YWwuZXJyb3IpOwogICAgICBzZXRFcnJvcihwZW9wbGVJbnB1dCwgcGVvcGxlLmVycm9yKTsKICAgICAgaWYgKHRvdGFsLmVycm9yIHx8IHBlb3BsZS5lcnJvcikgewogICAgICAgIGNsZWFyUmVzdWx0KCflhaXlipvlhoXlrrnjgpLnorroqo3jgZfjgabjgY/jgaDjgZXjgYTjgIInKTsKICAgICAgICBpZiAoZm9jdXNFcnJvcikgKHRvdGFsLmVycm9yID8gdG90YWxJbnB1dCA6IHBlb3BsZUlucHV0KS5mb2N1cygpOwogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICBjb25zdCBlYWNoID0gTWF0aC5jZWlsKHRvdGFsLnZhbHVlIC8gcGVvcGxlLnZhbHVlKTsKICAgICAgY29uc3QgY29sbGVjdGVkID0gZWFjaCAqIHBlb3BsZS52YWx1ZTsKICAgICAgY29uc3QgZXh0cmEgPSBjb2xsZWN0ZWQgLSB0b3RhbC52YWx1ZTsKICAgICAgY29uc3QgcmVzdWx0VmFsdWUgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgncmVzdWx0LXZhbHVlJyk7CiAgICAgIHJlc3VsdFZhbHVlLnRleHRDb250ZW50ID0gbnVtYmVyRm9ybWF0LmZvcm1hdChlYWNoKTsKICAgICAgcmVzdWx0VmFsdWUuY2xhc3NMaXN0LnRvZ2dsZSgnY29tcGFjdCcsIHJlc3VsdFZhbHVlLnRleHRDb250ZW50Lmxlbmd0aCA+IDcpOwogICAgICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgncmVzdWx0LXRvdGFsJykudGV4dENvbnRlbnQgPSBudW1iZXJGb3JtYXQuZm9ybWF0KHRvdGFsLnZhbHVlKSArICflhoYnOwogICAgICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgncmVzdWx0LXBlb3BsZScpLnRleHRDb250ZW50ID0gbnVtYmVyRm9ybWF0LmZvcm1hdChwZW9wbGUudmFsdWUpICsgJ+S6uic7CiAgICAgIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdyZXN1bHQtY29sbGVjdGVkJykudGV4dENvbnRlbnQgPSBudW1iZXJGb3JtYXQuZm9ybWF0KGNvbGxlY3RlZCkgKyAn5YaGJzsKICAgICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3Jlc3VsdC1ub3RlJykudGV4dENvbnRlbnQgPSBleHRyYSA9PT0gMAogICAgICAgID8gJ+err+aVsOOBquOBl+OAguWFqOWToeWQjOOBmOmHkemhjeOBp+WJsuOCiuWIh+OCjOOBvuOBmeOAgicKICAgICAgICA6ICflhajlk6HjgYzjgZPjga7ph5HpoY3jgpLmiZXjgYbjgajjgIHliIfjgorkuIrjgZLliIbjgajjgZfjgaYnICsgbnVtYmVyRm9ybWF0LmZvcm1hdChleHRyYSkgKyAn5YaG5aSa44GP6ZuG44G+44KK44G+44GZ44CCJzsKICAgIH0KCiAgICBmb3JtLmFkZEV2ZW50TGlzdGVuZXIoJ3N1Ym1pdCcsIGZ1bmN0aW9uIChldmVudCkgewogICAgICBldmVudC5wcmV2ZW50RGVmYXVsdCgpOwogICAgICBjYWxjdWxhdGUodHJ1ZSk7CiAgICB9KTsKICAgIGZvciAoY29uc3QgaW5wdXQgb2YgW3RvdGFsSW5wdXQsIHBlb3BsZUlucHV0XSkgewogICAgICBpbnB1dC5hZGRFdmVudExpc3RlbmVyKCdpbnB1dCcsIGZ1bmN0aW9uICgpIHsKICAgICAgICBzZXRFcnJvcihpbnB1dCwgJycpOwogICAgICAgIGNsZWFyUmVzdWx0KCfjgIzoqIjnrpfjgZnjgovjgI3jgpLmirzjgZnjgajntZDmnpzjgYzooajnpLrjgZXjgozjgb7jgZnjgIInKTsKICAgICAgfSk7CiAgICB9CiAgICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnY2xlYXItYnV0dG9uJykuYWRkRXZlbnRMaXN0ZW5lcignY2xpY2snLCBmdW5jdGlvbiAoKSB7CiAgICAgIHRvdGFsSW5wdXQudmFsdWUgPSAnJzsKICAgICAgcGVvcGxlSW5wdXQudmFsdWUgPSAnJzsKICAgICAgc2V0RXJyb3IodG90YWxJbnB1dCwgJycpOwogICAgICBzZXRFcnJvcihwZW9wbGVJbnB1dCwgJycpOwogICAgICBjbGVhclJlc3VsdCgn6YeR6aGN44Go5Lq65pWw44KS5YWl5Yqb44GX44Gm44GP44Gg44GV44GE44CCJyk7CiAgICAgIHRvdGFsSW5wdXQuZm9jdXMoKTsKICAgIH0pOwogICAgY2FsY3VsYXRlKGZhbHNlKTsKICA8L3NjcmlwdD4KPC9ib2R5Pgo8L2h0bWw+Cg==">動く完成例をダウンロード</a>
 <div class="compare-card">
 <ol class="practice-steps">
 <li><strong>準備した作業フォルダを確認する</strong>
@@ -903,10 +885,8 @@ h1{font-size:28pt;margin-bottom:8mm}
 </details>
 </section>
 <aside class="prompt-context" aria-label="モデルの進化と利用条件">
-
-<p class="practice-lead">2026年9月、<a class="keep" href="https://www.anthropic.com/claude/fable" target="_blank" rel="noopener noreferrer">Fable 5.1</a>や<a href="https://openai.com/index/gpt-6-astra/" target="_blank" rel="noopener noreferrer">Astra</a>に続き、<a class="keep" href="https://www.anthropic.com/claude-opus-5-5" target="_blank" rel="noopener noreferrer">Opus 5.5</a>や<a class="keep" href="https://openai.com/index/introducing-gpt-6-1-sol/" target="_blank" rel="noopener noreferrer">GPT-6.1 Sol</a>も登場しました。<br>AIに任せられる範囲がさらに広がりました。<br>以前うまくいかなかった使い方も、今のAIでもう一度試してみてください。</p>
-<p class="practice-lead">ただし、<a href="https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex" target="_blank" rel="noopener noreferrer">AstraはPlusのCodexでも利用枠を早く使い切ることがあります</a>。<a href="https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan" target="_blank" rel="noopener noreferrer"><span class="keep">Fable 5.1</span>は<span class="keep">Claude Pro</span>では別料金</a>です。</p>
-
+<p class="practice-lead">2026年12月、<a href="https://www.anthropic.com/claude-opus-5-6" target="_blank" rel="noopener noreferrer">Opus 5.6とSonnet 5.6</a>が登場しました。Codexでは<a href="https://learn.chatgpt.com/ja-JP/docs/models?surface=app" target="_blank" rel="noopener noreferrer">GPT-6.3 AstraやGPT-6.2 Sol</a>が使えます。<br>AIに任せられる範囲がさらに広がりました。<br>以前うまくいかなかった使い方も、今のAIでもう一度試してみてください。</p>
+<p class="practice-lead">ただし、<a href="https://learn.chatgpt.com/ja-JP/docs/pricing" target="_blank" rel="noopener noreferrer">PlusのCodexでは、大きな作業や長い作業ほど利用枠を早く消費します</a>。<a href="https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan" target="_blank" rel="noopener noreferrer"><span class="keep">Fable 5.2</span>は<span class="keep">Claude Pro</span>では別料金</a>です。</p>
 </aside>
 </section>
 
@@ -1283,8 +1263,21 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
     content.hidden = false;
     welcome.hidden = true;
     skip.hidden = false;
-    title.focus({ preventScroll: true });
-    window.scrollTo(0, 0);
+    // 目次のほか、本文中でリンクしている手順にも直接移動できるようにする。
+    const hash = window.location.hash;
+    const links = document.querySelectorAll('a[href^="#"]');
+    const linked = hash && hash !== '#guide-content' && Array.from(links).some(link => link.getAttribute('href') === hash);
+    const target = linked && document.getElementById(hash.slice(1));
+    if (target) {
+      const labelId = target.getAttribute('aria-labelledby');
+      const heading = (labelId && document.getElementById(labelId)) || target;
+      heading.setAttribute('tabindex', '-1');
+      heading.focus({ preventScroll: true });
+      target.scrollIntoView({ block: 'start' });
+    } else {
+      title.focus({ preventScroll: true });
+      window.scrollTo(0, 0);
+    }
   });
   // スクリプトが動かなくても、通常のページ内リンクで本文を読めるようにする。
   content.hidden = true;
@@ -1304,7 +1297,8 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
   const briefText = byId('build-brief-text');
   const outline = byId('build-outline');
   const outlineList = byId('build-outline-list');
-  const preview = byId('build-preview');
+  let preview = byId('build-preview');
+  const blankPreview = preview.cloneNode(false);
   const cover = byId('build-preview-cover');
   const caption = byId('build-caption');
   const progress = byId('build-progress');
@@ -1584,14 +1578,20 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
         }, '*');`;
       return html.replace('</body>', '\x3Cscript>' + bridge + '<' + '/script></body>');
     }
+    // 表示中の枠でページを移動すると、各工程がブラウザの「戻る」履歴に残る。
+    function replacePreview(html) {
+      const next = blankPreview.cloneNode(false);
+      if (html !== undefined) next.srcdoc = html;
+      preview.replaceWith(next);
+      preview = next;
+    }
     function showPreview(segment, nextMode, check = null) {
       revision += 1;
       mode = 'waiting';
       previousTime = null;
       pendingPreview = { revision, nextMode, check };
       if (check) setCheck(check, 'pending');
-      // URLへの移動を挟まず、同じサンドボックス内で各工程のHTMLを表示する。
-      preview.srcdoc = previewDocument(segment, check, revision);
+      replacePreview(previewDocument(segment, check, revision));
       cover.hidden = true;
       clearTimeout(loadTimeout);
       loadTimeout = setTimeout(() => {
@@ -1646,6 +1646,7 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
     }
     function invalidatePreview() {
       revision += 1;
+      if (pendingPreview?.check) setCheck(pendingPreview.check, 'unchecked');
       pendingPreview = null;
       clearTimeout(loadTimeout);
     }
@@ -1654,8 +1655,7 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
       invalidatePreview();
       resetChecks();
       cover.hidden = false;
-      preview.removeAttribute('srcdoc');
-      preview.removeAttribute('src');
+      replacePreview();
       progress.style.width = '0%';
       started = true;
       beginSegment(0);
@@ -1680,6 +1680,10 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
       setPlaying(false);
       invalidatePreview();
       if (stage < 4) resetChecks();
+      if (stage === 0) {
+        cover.hidden = false;
+        replacePreview();
+      }
       started = true;
       const index = segments.findIndex(segment => segment.stage === stage);
       beginSegment(index);
@@ -1693,6 +1697,33 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
     caption.textContent = 'デモを読み込めませんでした。上の「動く完成例をダウンロード」から計算機を開けます。';
   }
 })();
+// 折り返しで行数が変わっても、サイズ変更前に末尾を見ていた人だけ追従させる。
+function trackChatScroll(chat) {
+  let width = chat.clientWidth;
+  let height = chat.clientHeight;
+  let following = true;
+
+  function syncSize() {
+    if (width === chat.clientWidth && height === chat.clientHeight) return false;
+    width = chat.clientWidth;
+    height = chat.clientHeight;
+    if (following) chat.scrollTop = chat.scrollHeight;
+    return true;
+  }
+  function readPosition() {
+    if (!syncSize()) following = chat.scrollHeight - height - chat.scrollTop <= 2;
+    return following;
+  }
+  chat.addEventListener('scroll', readPosition, { passive: true });
+  window.addEventListener('resize', syncSize);
+  if (typeof ResizeObserver !== 'undefined') new ResizeObserver(syncSize).observe(chat);
+  return jump => {
+    if (jump) following = true;
+    else readPosition();
+    return following;
+  };
+}
+
 (() => {
   'use strict';
   const byId = id => document.getElementById(id);
@@ -1704,6 +1735,7 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
   const caption = byId('study-caption');
   const source = byId('study-source');
   const chat = byId('study-chat-body');
+  const shouldFollow = trackChatScroll(chat);
   const composer = byId('study-composer');
   const composerText = byId('study-composer-text');
   const stageButtons = [0, 1, 2, 3, 4].map(stage => byId('study-stage-' + stage));
@@ -1740,7 +1772,7 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
     play.textContent = playing ? 'Ⅱ 一時停止' : complete ? '↻ もう一度再生' : started ? '▶ 続きから再生' : '▶ 再生する';
     play.setAttribute('aria-pressed', String(playing));
   }
-  function render(force = false) {
+  function render(force = false, jumpToMessage = false) {
     const amount = fraction();
     const phase = phases[phaseIndex];
     const draftIndex = phaseIndex === 2 ? 0 : phaseIndex === 5 ? 2 : -1;
@@ -1751,6 +1783,7 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
     byId('study-progress').value = complete ? 100 : (phaseIndex + amount * .8) / phases.length * 100;
     if (!force && renderKey === previousRender) return;
     previousRender = renderKey;
+    const follow = shouldFollow(jumpToMessage);
     panel.dataset.phase = String(phaseIndex);
     source.style.backgroundSize = (phaseIndex === 0 ? 0 : phaseIndex === 1 ? amount * 100 : 100) + '% 100%';
     byId('study-selection-status').textContent = phaseIndex === 0 ? '' : phaseIndex === 1 && amount < 1 ? 'この一文を選んでいます' : 'この一文をコピーしました（再現）';
@@ -1767,9 +1800,8 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
       else button.removeAttribute('aria-current');
       button.classList.toggle('is-past', index < phase.stage);
     });
-    // ページ全体を動かさず、会話欄の新しい発言だけを見える位置にする。
-    if (phaseIndex >= 2) chat.scrollTop = chat.scrollHeight;
-    else chat.scrollTop = 0;
+    if (phaseIndex < 2) chat.scrollTop = 0;
+    else if (follow) chat.scrollTop = chat.scrollHeight;
   }
   function schedule() {
     if (playing && !frameId) frameId = requestAnimationFrame(tick);
@@ -1811,7 +1843,7 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
     elapsed = 0;
     started = true;
     complete = false;
-    render(true);
+    render(true, true);
     setCaption();
     setPlaying(true);
   }
@@ -1833,7 +1865,7 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
     complete = false;
     phaseIndex = stagePhases[stage];
     elapsed = duration();
-    render(true);
+    render(true, true);
     setCaption();
     updateControls();
   }));
@@ -1858,6 +1890,7 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
   const speedControl = byId('drill-speed');
   const caption = byId('drill-caption');
   const chat = byId('drill-chat-body');
+  const shouldFollow = trackChatScroll(chat);
   const composer = byId('drill-composer');
   const composerText = byId('drill-composer-text');
   const cards = ['intro', 'example', 'first', 'second', 'retry'];
@@ -1907,7 +1940,7 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
     play.textContent = playing ? 'Ⅱ 一時停止' : complete ? '↻ もう一度再生' : started ? '▶ 続きから再生' : '▶ 再生する';
     play.setAttribute('aria-pressed', String(playing));
   }
-  function render(force = false) {
+  function render(force = false, jumpToMessage = false) {
     const phase = phases[phaseIndex];
     const amount = fraction();
     const activeIndex = phase.draft ?? phase.message;
@@ -1916,6 +1949,7 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
     byId('drill-progress').value = complete ? 100 : (phaseIndex + amount * .8) / phases.length * 100;
     if (!force && key === previousRender) return;
     previousRender = key;
+    const follow = shouldFollow(jumpToMessage);
     panel.dataset.phase = String(phaseIndex);
     cards.forEach(card => { byId('drill-card-' + card).hidden = card !== phase.board; });
     messages.forEach((message, index) => {
@@ -1936,7 +1970,7 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
       else button.removeAttribute('aria-current');
       button.classList.toggle('is-past', index < phase.stage);
     });
-    chat.scrollTop = chat.scrollHeight;
+    if (follow) chat.scrollTop = chat.scrollHeight;
   }
   function setCaption() {
     caption.textContent = complete ? '解けたら少し難しく。つまずいたら同じ難しさで。自分の回答に合わせて、問題を作ってもらえます。' : phases[phaseIndex].note;
@@ -1976,7 +2010,7 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
     elapsed = 0;
     started = true;
     complete = false;
-    render(true);
+    render(true, true);
     setCaption();
     setPlaying(true);
   }
@@ -1998,7 +2032,7 @@ $i は0 → 1 → 2と進みます。0のときにも表示するので、全部
     complete = false;
     phaseIndex = stagePhases[stage];
     elapsed = duration();
-    render(true);
+    render(true, true);
     setCaption();
     updateControls();
   }));
